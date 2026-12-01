@@ -78,14 +78,14 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
   </div>
   <div class="stats">
     <div class="stat danger"><div class="n">0</div><div class="l">高深刻度</div></div>
-    <div class="stat warn"><div class="n">65</div><div class="l">脆弱性</div></div>
+    <div class="stat warn"><div class="n">66</div><div class="l">脆弱性</div></div>
     <div class="stat info"><div class="n">20</div><div class="l">ニュース</div></div>
   </div>
 </header>
 
 <!-- タブ -->
 <div class="tabs">
-  <button class="tab active" onclick="switchTab('vuln',this)">⚠️ 脆弱性情報 <span class="cnt">65</span></button>
+  <button class="tab active" onclick="switchTab('vuln',this)">⚠️ 脆弱性情報 <span class="cnt">66</span></button>
   <button class="tab" onclick="switchTab('news',this)">📰 ニュース <span class="cnt">20</span></button>
 </div>
 
@@ -104,6 +104,20 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
       <th>日付</th><th>ソース</th><th>タイトル / CVE</th><th>深刻度</th><th>概要</th>
     </tr></thead>
     <tbody>
+      <tr data-sev="" data-src="JVN">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
+        <td class="title-cell"><a href="https://jvn.jp/jp/JVN73624238/" target="_blank" rel="noopener">Movable TypeにおけるOSコマンドインジェクションの脆弱性</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc">シックス・アパート株式会社が提供するMovable Typeには、OSコマンドインジェクションの脆弱性が存在します。</td>
+      </tr>
+      <tr data-sev="" data-src="JVN">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
+        <td class="title-cell"><a href="https://jvn.jp/vu/JVNVU91472227/" target="_blank" rel="noopener">Apache Struts 2における複数の脆弱性（2026年11月）</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc">The Apache Software Foundationから、Apache Struts 2の9件の脆弱性に対してアドバイザリが公開されました。</td>
+      </tr>
       <tr data-sev="" data-src="JVN">
         <td class="date">2026-11-30</td>
         <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
@@ -232,19 +246,12 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td><span class="na">—</span></td>
         <td class="desc">OpenSSL ProjectからOpenSSL Security Advisory [17th November 2026]が公開されました。</td>
       </tr>
-      <tr data-sev="" data-src="JVN">
-        <td class="date">2026-11-18</td>
-        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
-        <td class="title-cell"><a href="https://jvn.jp/vu/JVNVU99888632/" target="_blank" rel="noopener">CISA ICS Advisory / ICS Medical Advisory（2026年11月17日）</a><div class="cve-row"></div></td>
+      <tr data-sev="" data-src="JPCERT 注意喚起">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#f0883e;color:#f0883e">JPCERT 注意喚起</span></td>
+        <td class="title-cell"><a href="https://www.jpcert.or.jp/at/2026/at260036.html" target="_blank" rel="noopener">注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)</a><div class="cve-row"></div></td>
         <td><span class="na">—</span></td>
-        <td class="desc">米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。</td>
-      </tr>
-      <tr data-sev="" data-src="JVN">
-        <td class="date">2026-11-17</td>
-        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
-        <td class="title-cell"><a href="https://jvn.jp/jp/JVN02242982/" target="_blank" rel="noopener">プリザンターにおける複数の脆弱性</a><div class="cve-row"></div></td>
-        <td><span class="na">—</span></td>
-        <td class="desc">株式会社インプリムが提供するプリザンターには、複数の脆弱性が存在します。</td>
+        <td class="desc"></td>
       </tr>
       <tr data-sev="" data-src="JPCERT 注意喚起">
         <td class="date">2026-11-20</td>
@@ -278,13 +285,6 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td class="date">2026-10-14</td>
         <td><span class="src-badge" style="border-color:#f0883e;color:#f0883e">JPCERT 注意喚起</span></td>
         <td class="title-cell"><a href="https://www.jpcert.or.jp/at/2026/at260032.html" target="_blank" rel="noopener">注意喚起: SiteGuard Server EditionにおけるOSコマンドインジェクションの脆弱性（CVE-2026-106931）に関する注意喚起  (公開)</a><div class="cve-row"></div></td>
-        <td><span class="na">—</span></td>
-        <td class="desc"></td>
-      </tr>
-      <tr data-sev="" data-src="JPCERT 注意喚起">
-        <td class="date">2026-10-14</td>
-        <td><span class="src-badge" style="border-color:#f0883e;color:#f0883e">JPCERT 注意喚起</span></td>
-        <td class="title-cell"><a href="https://www.jpcert.or.jp/at/2026/at260031.html" target="_blank" rel="noopener">注意喚起: 2026年10月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)</a><div class="cve-row"></div></td>
         <td><span class="na">—</span></td>
         <td class="desc"></td>
       </tr>
@@ -443,6 +443,13 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td class="desc">認証を有効にしていないNode-REDに悪意ある制御フローが登録される問題（CVE-2026-58115）について</td>
       </tr>
       <tr data-sev="" data-src="IPA 脆弱性">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#d29922;color:#d29922">IPA 脆弱性</span></td>
+        <td class="title-cell"><a href="https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html" target="_blank" rel="noopener">「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc"></td>
+      </tr>
+      <tr data-sev="" data-src="IPA 脆弱性">
         <td class="date">2026-11-24</td>
         <td><span class="src-badge" style="border-color:#d29922;color:#d29922">IPA 脆弱性</span></td>
         <td class="title-cell"><a href="https://www.ipa.go.jp/security/security-alert/2026/alert20261124.html" target="_blank" rel="noopener">VMware製品の脆弱性対策について(CVE-2026-123890)</a><div class="cve-row"></div></td>
@@ -577,6 +584,60 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
     </tr></thead>
     <tbody>
       <tr data-src="SecurityNext">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193580" target="_blank" rel="noopener">「Movable Type」に深刻な脆弱性 - すでに攻撃も</a></td>
+        <td class="desc">シックス・アパートが提供するコンテンツマネジメントシステムの「Movable Type」に深刻な脆弱性が明らかとなった。すでに脆弱性を悪用した攻撃が観測されている。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-11-30</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193550" target="_blank" rel="noopener">米当局、「Rejetto HFS」「TYPO3 CMS」の脆弱性悪用に注意喚起</a></td>
+        <td class="desc">ファイル共有サーバ「Rejetto HTTP File Server（HFS）」やコンテンツマネジメントシステム「TYPO3 CMS」の脆弱性がサイバー攻撃に悪用されていることを受け、米当局は注意喚起を行った。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-11-30</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193556" target="_blank" rel="noopener">ネットワーク監視ツール「Cacti」に脆弱性 - 攻撃試行も観測</a></td>
+        <td class="desc">Cacti Groupが開発するオープンソースのネットワーク監視ツール「Cacti」に脆弱性が明らかとなった。すでに脆弱性を悪用する試みが観測されている。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193563" target="_blank" rel="noopener">「Apache Struts」に複数の脆弱性 - 修正版が公開</a></td>
+        <td class="desc">Javaのウェブアプリケーションフレームワーク「Apache Struts」に複数の脆弱性が明らかとなった。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193576" target="_blank" rel="noopener">コミュニティサイトで登録情報の改ざんや情報流出 - ミツカン</a></td>
+        <td class="desc">Mizkanは、コミュニティサイト「ミツカン 365」において、登録情報の流出や改ざんが確認されたことを明らかにした。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193565" target="_blank" rel="noopener">サイバー攻撃で受講者の個人情報が流出 - NHK文化センター</a></td>
+        <td class="desc">NHK文化センターは、同社の講座受講者に関する個人情報が外部に流出したことを明らかにした。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193454" target="_blank" rel="noopener">患者情報含むバックアップHDDを紛失 - 佐久総合病院</a></td>
+        <td class="desc">佐久総合病院は、患者の個人情報が保存されたバックアップ用ハードディスクが所在不明になっていることを明らかにした。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193159" target="_blank" rel="noopener">三井ショッピングパークアプリで会員情報が流出</a></td>
+        <td class="desc">三井不動産と三井不動産商業マネジメントは、両社が運営する三井ショッピングパークアプリにおいて、会員情報の一部が流出したことを明らかにした。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-01</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193571" target="_blank" rel="noopener">個人情報を含む行政文書ファイルが所在不明 - 厚労省</a></td>
+        <td class="desc">厚生労働省は、研修に関する決裁文書が綴じられたファイルが所在不明となっていることを明らかにした。</td>
+      </tr>
+      <tr data-src="SecurityNext">
         <td class="date">2026-11-30</td>
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/193502" target="_blank" rel="noopener">「Drupal」や「GeoServer」の脆弱性悪用に注意喚起 - 米当局</a></td>
@@ -601,6 +662,30 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td class="desc">NVIDIAは、「Jetson Linux」や「IGX OS」に関する複数の脆弱性を明らかにした。脆弱性を修正したアップデートを提供している。</td>
       </tr>
       <tr data-src="SecurityNext">
+        <td class="date">2026-11-30</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193155" target="_blank" rel="noopener">通販サイトに不正アクセス、個人情報流出のおそれ - 六花亭</a></td>
+        <td class="desc">菓子メーカーの六花亭は、「六花亭オンラインショップ」が不正アクセスを受け、個人情報が流出した可能性があることを明らかにした。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-11-30</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193488" target="_blank" rel="noopener">通販サイトのアドレス帳情報が外部流出 - 大丸松坂屋</a></td>
+        <td class="desc">大丸松坂屋百貨店は、通信販売サイト「大丸松坂屋オンラインストア」において、顧客のアドレス帳に登録された個人情報が流出したことを明らかにした。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-11-30</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193490" target="_blank" rel="noopener">15件のMS 365アカウントに不正アクセス - 内閣府</a></td>
+        <td class="desc">内閣府は、沖縄総合事務局が利用するメールアカウントが不正アクセスを受け、個人情報を含むメールの一部が流出した可能性があることを明らかにした。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-11-30</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/193492" target="_blank" rel="noopener">「ピックゴー」、顧客やドライバーの個人情報が流出か</a></td>
+        <td class="desc">荷主と配送ドライバーのマッチングサービス「ピックゴー」において、ドライバーや荷主の個人情報が外部に流出した可能性があることがわかった。</td>
+      </tr>
+      <tr data-src="SecurityNext">
         <td class="date">2026-11-29</td>
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/193497" target="_blank" rel="noopener">先週注目された記事（2026年11月22日〜2026年11月28日）</a></td>
@@ -617,91 +702,13 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/193429" target="_blank" rel="noopener">「SolarWinds Serv-U」に脆弱性 - 9件が「クリティカル」</a></td>
         <td class="desc">SolarWindsは、ファイル転送ソリューション「SolarWinds Serv-U」のセキュリティアップデートを公開した。重要度が「クリティカル」とされる脆弱性も複数対処している。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-27</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193294" target="_blank" rel="noopener">組み込みLinux向けツール「BusyBox」に深刻な脆弱性</a></td>
-        <td class="desc">組み込みLinuxなどで利用されるユーティリティ集「BusyBox」に脆弱性が明らかとなった。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-27</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193437" target="_blank" rel="noopener">HPEのネットワーク管理製品「AirWave」に深刻な脆弱性</a></td>
-        <td class="desc">Hewlett Packard Enterprise（HPE）は、ネットワーク管理ソフトウェア「AirWave」のセキュリティアップデートを公開した。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-27</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193451" target="_blank" rel="noopener">「Drupal」が再アップデート、前回更新後も一部サイトは脆弱 - 侵害調査を</a></td>
-        <td class="desc">コンテンツ管理システム「Drupal」に深刻な脆弱性が明らかとなった。前回のアップデートを実施していても、特定条件で悪用が可能で、すでに侵害されているおそれもあるとして利用者に注意を呼びかけている。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-27</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193439" target="_blank" rel="noopener">政府調達情報システムのサーバから個人情報流出か - 文科省</a></td>
-        <td class="desc">文部科学省は、政府調達情報システムを構成するサーバが侵害され、関係者の個人情報が外部に流出した可能性があることを明らかにした。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-27</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193168" target="_blank" rel="noopener">契約者向けマイページに不正アクセス、個人情報が流出 - 東京海上ダイレクト</a></td>
-        <td class="desc">東京海上ダイレクト損害保険は、契約者向けマイページが不正アクセスを受け、顧客の個人情報が流出したことを明らかにした。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-27</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193162" target="_blank" rel="noopener">問合フォームで設定不備、個人情報が閲覧可能に - ソースネクスト</a></td>
-        <td class="desc">ソフトウェアなどを販売しているソースネクストは、ウェブサイトに設置しているフォームに不備があり、個人情報が閲覧可能になっていたことを明らかにした。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-27</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193310" target="_blank" rel="noopener">化粧品通販サイトに不正アクセス - 個人情報流出の可能性</a></td>
-        <td class="desc">化粧品の通信販売サイト「ヴェレダ公式オンラインショップ」が不正アクセスを受け、個人情報が流出した可能性があることがわかった。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-26</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193353" target="_blank" rel="noopener">「Joomla」に58件の脆弱性 - 「クリティカル」は4件</a></td>
-        <td class="desc">コンテンツ管理システム「Joomla」に複数の脆弱性が明らかとなった。開発チームでは、脆弱性へ対処したアップデートを提供している。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-26</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193360" target="_blank" rel="noopener">悪用確認済みの脆弱性10件を「KEV」に追加 - 米当局</a></td>
-        <td class="desc">MitelのコミュニケーションツールやJuniper Networksのネットワーク製品の脆弱性がサイバー攻撃に悪用されている。米当局が注意喚起を行った。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-26</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193385" target="_blank" rel="noopener">「Jenkins」の11プラグインに脆弱性 - 修正版を提供</a></td>
-        <td class="desc">ソフトウェア開発の自動化ツール「Jenkins」の複数プラグインに脆弱性が明らかとなった。「クリティカル」とされる脆弱性も含まれる。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-26</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193319" target="_blank" rel="noopener">DellのネットワークOSに深刻な脆弱性 - 800件弱の脆弱性に対応</a></td>
-        <td class="desc">Dellは、ネットワークOS「Dell Enterprise SONiC Distribution」のセキュリティアップデートを公開した。依存するサードパーティ製ソフトウェアを含めると800件近い脆弱性が修正されている。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-26</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193302" target="_blank" rel="noopener">AI向けストレージ基盤「NVIDIA AIStore」に複数の脆弱性</a></td>
-        <td class="desc">NVIDIAは、AI向けのストレージ基盤「NVIDIA AIStore」に関するセキュリティアドバイザリを公開した。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-11-26</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193365" target="_blank" rel="noopener">不正アプリ導入を促すメール急増 - 「第一生命」などブランド悪用</a></td>
-        <td class="desc">「第一生命」になりすまし、スマートフォンに不正なアプリをインストールさせようとするフィッシング攻撃が確認された。「第一生命」に限らず、広いブランドが悪用されているとしてフィッシング対策協議会では注意を呼びかけている。</td>
       </tr></tbody>
   </table>
   </div>
 </section>
 
 <footer>
-  <span>最終更新: 2026年11月30日 17:30 JST</span>
+  <span>最終更新: 2026年12月02日 01:09 JST</span>
   <span>情報源: JVN iPedia / JPCERT/CC / IPA / SecurityNext</span>
 </footer>
 
