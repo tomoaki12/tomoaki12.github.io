@@ -78,14 +78,14 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
   </div>
   <div class="stats">
     <div class="stat danger"><div class="n">0</div><div class="l">高深刻度</div></div>
-    <div class="stat warn"><div class="n">69</div><div class="l">脆弱性</div></div>
+    <div class="stat warn"><div class="n">71</div><div class="l">脆弱性</div></div>
     <div class="stat info"><div class="n">20</div><div class="l">ニュース</div></div>
   </div>
 </header>
 
 <!-- タブ -->
 <div class="tabs">
-  <button class="tab active" onclick="switchTab('vuln',this)">⚠️ 脆弱性情報 <span class="cnt">69</span></button>
+  <button class="tab active" onclick="switchTab('vuln',this)">⚠️ 脆弱性情報 <span class="cnt">71</span></button>
   <button class="tab" onclick="switchTab('news',this)">📰 ニュース <span class="cnt">20</span></button>
 </div>
 
@@ -104,6 +104,27 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
       <th>日付</th><th>ソース</th><th>タイトル / CVE</th><th>深刻度</th><th>概要</th>
     </tr></thead>
     <tbody>
+      <tr data-sev="" data-src="JVN">
+        <td class="date">2026-12-18</td>
+        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
+        <td class="title-cell"><a href="https://jvn.jp/jp/JVN64740097/" target="_blank" rel="noopener">SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc">ソフトバンク株式会社が提供するAirターミナル6には、OSコマンドインジェクションの脆弱性が存在します。</td>
+      </tr>
+      <tr data-sev="" data-src="JVN">
+        <td class="date">2026-12-18</td>
+        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
+        <td class="title-cell"><a href="https://jvn.jp/vu/JVNVU94213869/" target="_blank" rel="noopener">Siemens製品に対するアップデート（2026年12月）</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc">Siemensから各製品向けのアドバイザリが公表されました。</td>
+      </tr>
+      <tr data-sev="" data-src="JVN">
+        <td class="date">2026-12-18</td>
+        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
+        <td class="title-cell"><a href="https://jvn.jp/vu/JVNVU94611426/" target="_blank" rel="noopener">CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc">米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。</td>
+      </tr>
       <tr data-sev="" data-src="JVN">
         <td class="date">2026-12-17</td>
         <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
@@ -131,13 +152,6 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td class="title-cell"><a href="https://jvn.jp/vu/JVNVU97767394/" target="_blank" rel="noopener">CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性</a><div class="cve-row"></div></td>
         <td><span class="na">—</span></td>
         <td class="desc">CERT/CCから本件に関するアドバイザリが公表されました。</td>
-      </tr>
-      <tr data-sev="" data-src="JVN">
-        <td class="date">2026-12-17</td>
-        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
-        <td class="title-cell"><a href="https://jvn.jp/vu/JVNVU94213869/" target="_blank" rel="noopener">Siemens製品に対するアップデート（2026年12月）</a><div class="cve-row"></div></td>
-        <td><span class="na">—</span></td>
-        <td class="desc">Siemensから各製品向けのアドバイザリが公表されました。</td>
       </tr>
       <tr data-sev="" data-src="JVN">
         <td class="date">2026-12-16</td>
@@ -230,19 +244,12 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td><span class="na">—</span></td>
         <td class="desc">米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。</td>
       </tr>
-      <tr data-sev="" data-src="JVN">
-        <td class="date">2026-12-10</td>
-        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
-        <td class="title-cell"><a href="https://jvn.jp/vu/JVNVU90818181/" target="_blank" rel="noopener">キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性</a><div class="cve-row"></div></td>
+      <tr data-sev="" data-src="JPCERT 注意喚起">
+        <td class="date">2026-12-17</td>
+        <td><span class="src-badge" style="border-color:#f0883e;color:#f0883e">JPCERT 注意喚起</span></td>
+        <td class="title-cell"><a href="https://www.jpcert.or.jp/at/2026/at260040.html" target="_blank" rel="noopener">注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)</a><div class="cve-row"></div></td>
         <td><span class="na">—</span></td>
-        <td class="desc">株式会社キーエンスが提供するKV STUDIOおよびKV REPLAY VIEWERには、解放済みメモリ使用の脆弱性が存在します。</td>
-      </tr>
-      <tr data-sev="" data-src="JVN">
-        <td class="date">2026-12-10</td>
-        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
-        <td class="title-cell"><a href="https://jvn.jp/vu/JVNVU96566295/" target="_blank" rel="noopener">キーエンス製VT STUDIOにおける複数の脆弱性</a><div class="cve-row"></div></td>
-        <td><span class="na">—</span></td>
-        <td class="desc">株式会社キーエンスが提供するVT STUDIOには、複数の脆弱性が存在します。</td>
+        <td class="desc"></td>
       </tr>
       <tr data-sev="" data-src="JPCERT 注意喚起">
         <td class="date">2026-12-15</td>
@@ -276,13 +283,6 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td class="date">2026-11-20</td>
         <td><span class="src-badge" style="border-color:#f0883e;color:#f0883e">JPCERT 注意喚起</span></td>
         <td class="title-cell"><a href="https://www.jpcert.or.jp/at/2026/at260033.html" target="_blank" rel="noopener">注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)</a><div class="cve-row"></div></td>
-        <td><span class="na">—</span></td>
-        <td class="desc"></td>
-      </tr>
-      <tr data-sev="" data-src="JPCERT 注意喚起">
-        <td class="date">2026-11-11</td>
-        <td><span class="src-badge" style="border-color:#f0883e;color:#f0883e">JPCERT 注意喚起</span></td>
-        <td class="title-cell"><a href="https://www.jpcert.or.jp/at/2026/at260035.html" target="_blank" rel="noopener">注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)</a><div class="cve-row"></div></td>
         <td><span class="na">—</span></td>
         <td class="desc"></td>
       </tr>
@@ -455,6 +455,20 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td class="desc">JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開</td>
       </tr>
       <tr data-sev="" data-src="IPA 脆弱性">
+        <td class="date">2026-12-18</td>
+        <td><span class="src-badge" style="border-color:#d29922;color:#d29922">IPA 脆弱性</span></td>
+        <td class="title-cell"><a href="https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html" target="_blank" rel="noopener">PHPの脆弱性対策について（2026年12月）</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc"></td>
+      </tr>
+      <tr data-sev="" data-src="IPA 脆弱性">
+        <td class="date">2026-12-17</td>
+        <td><span class="src-badge" style="border-color:#d29922;color:#d29922">IPA 脆弱性</span></td>
+        <td class="title-cell"><a href="https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html" target="_blank" rel="noopener">【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc"></td>
+      </tr>
+      <tr data-sev="" data-src="IPA 脆弱性">
         <td class="date">2026-12-11</td>
         <td><span class="src-badge" style="border-color:#d29922;color:#d29922">IPA 脆弱性</span></td>
         <td class="title-cell"><a href="https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html" target="_blank" rel="noopener">更新：Microsoft 製品の脆弱性対策について(2026年12月)</a><div class="cve-row"></div></td>
@@ -605,6 +619,36 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
       <tr data-src="SecurityNext">
         <td class="date">2026-12-17</td>
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194396" target="_blank" rel="noopener">「PHP」脆弱性15件を修正 - 5件が「クリティカル」</a></td>
+        <td class="desc">プログラミング言語「PHP」の開発チームは現地時間2026年12月17日、セキュリティアップデートを公開した。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-18</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194393" target="_blank" rel="noopener">「VMware ESX」など複数製品にクリティカル脆弱性 - 修正版公開</a></td>
+        <td class="desc">Broadcomは現地時間2026年12月17日、「VMware ESX」などに関する複数の脆弱性を明らかにした。一部の脆弱性は、仮想マシン内の管理者権限を持つ第三者にホスト側でコードを実行されるおそれがあるという。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-18</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194426" target="_blank" rel="noopener">「Node.js」に深刻なRCE脆弱性 - 早急に更新を</a></td>
+        <td class="desc">「JavaScript」の実行環境である「Node.js」に深刻な脆弱性が明らかとなった。開発チームは早急なアップデートを実施するよう呼びかけている。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-18</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194409" target="_blank" rel="noopener">ブラウザ「Chrome」にセキュリティ更新 - 前回から2日</a></td>
+        <td class="desc">Googleは現地時間2026年12月17日、デスクトップ向けブラウザ「Chrome」のセキュリティアップデートを公開した。前回の公開から2日での更新となり、「クリティカル（Critical）」とされる脆弱性も含まれる。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-18</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194391" target="_blank" rel="noopener">「macOS」にアップデート、200件超の脆弱性を修正</a></td>
+        <td class="desc">Appleは現地時間2026年12月14日、「macOS」のセキュリティアップデートを提供した。200件以上の脆弱性に対処している。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-17</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/194322" target="_blank" rel="noopener">米当局、悪用確認の脆弱性22件に注意喚起 - 18件は対応期限を3日後に</a></td>
         <td class="desc">米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は現地時間2026年12月16日、「悪用が確認された脆弱性カタログ（KEV）」に22件の脆弱性を追加した。このうち18件は対応期限を3日後とするなど早急な対応を求めている。</td>
       </tr>
@@ -631,6 +675,30 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/194335" target="_blank" rel="noopener">「Drupal」に脆弱性、悪用も - サポート終了直後の「同10」にも修正版</a></td>
         <td class="desc">コンテンツ管理システム「Drupal」で、アクセスが制限された情報を認証なしに取得されるおそれがある脆弱性が明らかとなった。すでに攻撃への悪用が確認されている。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-17</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194378" target="_blank" rel="noopener">Oracle、月例更新でのべ305件の修正パッチを提供</a></td>
+        <td class="desc">Oracleは現地時間2026年12月15日、月例のセキュリティ更新「Critical Security Patch Update（CSPU）」を公開した。のべ305件のセキュリティパッチを提供している。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-17</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194365" target="_blank" rel="noopener">セコムトラスト、電子証明書約14万件が失効対象に - JPRSやNII分も</a></td>
+        <td class="desc">セコムトラストシステムズは、シリアル番号の生成処理に不備があった電子証明書を2026年12月19日までに失効させる。11月5日に発行処理を修正したが、それ以前の発行分は利用者側で差し替える必要がある。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-17</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194213" target="_blank" rel="noopener">ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム</a></td>
+        <td class="desc">ジャストシステムは、公式通信販売サイト「Just MyShop」において、顧客の個人情報が流出した可能性があることを明らかにした。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-17</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194349" target="_blank" rel="noopener">委託先が個人情報を再委託先へ提供 - 協会けんぽ</a></td>
+        <td class="desc">全国健康保険協会は、委託先が業務委託契約に反して一部業務を外部業者へ再委託していたことを明らかにした。個人情報も提供されていたという。</td>
       </tr>
       <tr data-src="SecurityNext">
         <td class="date">2026-12-15</td>
@@ -667,67 +735,13 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/194272" target="_blank" rel="noopener">「サイボウズ リモートサービス」にDoS脆弱性 - 6月に修正済み</a></td>
         <td class="desc">外部から社内システムへアクセスするための機能を提供する「サイボウズ リモートサービス」にDoS攻撃を受けるおそれがある脆弱性が明らかとなった。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-16</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194289" target="_blank" rel="noopener">「Firefox 162.0.1」が公開 - 重要度「高」の脆弱性を修正</a></td>
-        <td class="desc">Mozilla Foundationは現地時間2026年12月15日、ブラウザ「Firefox」のセキュリティアップデート「Firefox 162.0.1」を公開した。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-16</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194275" target="_blank" rel="noopener">中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出</a></td>
-        <td class="desc">中古ゴルフ用品の通販、買い取りサイト「ゴルフドゥ！オンラインショップ」が不正アクセスを受け、個人情報が流出したことがわかった。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-16</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/193896" target="_blank" rel="noopener">会員サービスで第三者が個人情報を参照 - 西武HD</a></td>
-        <td class="desc">西武ホールディングスと西武・プリンスホテルズワールドワイドは、ウェブサイトより会員情報が外部に流出したことを明らかにした。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-15</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194199" target="_blank" rel="noopener">Trellixのセキュリティ管理製品「Trellix HX Console」に深刻な脆弱性</a></td>
-        <td class="desc">Trellixが提供するエンドポイントセキュリティ製品の管理コンソール「Trellix HX Console」に、深刻な脆弱性3件が明らかになった。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-15</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194138" target="_blank" rel="noopener">WatchGuard製品に複数の脆弱性 - 9件が「クリティカル」</a></td>
-        <td class="desc">WatchGuard Technologiesのファイアウォール製品「Firebox」で使用される「Fireware OS」や、機器管理ソフトウェア「WatchGuard System Manager（WSM）」に複数の脆弱性が明らかとなった。認証なしにコードを実行されたり、管理サーバの設定を改変されたりするおそれがある。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-15</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194209" target="_blank" rel="noopener">EC-CUBE向け「決済ナビ」モジュールに脆弱性 - クレカ関連情報を平文保存</a></td>
-        <td class="desc">みずほファクターが提供するEC総合決済サービス「決済ナビ」の「EC-CUBE」向けモジュールに複数の脆弱性が明らかとなった。クレジットカード情報の非保持化に関するデータが平文で保存されていたという。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-14</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194163" target="_blank" rel="noopener">サービスフレームワーク「Apache CXF」に複数脆弱性 - 修正版が公開</a></td>
-        <td class="desc">オープンソースのサービスフレームワーク「Apache CXF」に11件の脆弱性が明らかとなった。開発チームではアップデートを呼びかけている。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-15</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194234" target="_blank" rel="noopener">「GitLab」が緊急アップデート - 同梱ライブラリに脆弱性</a></td>
-        <td class="desc">GitLabは、開発プラットフォーム「GitLab」の緊急セキュリティアップデートを公開した。深刻な脆弱性へ対処している。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-15</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194244" target="_blank" rel="noopener">トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で</a></td>
-        <td class="desc">トレンドマイクロは、脆弱性「NemesIIS」を悪用した攻撃を受け、顧客情報の一部が漏洩したことを明らかにした。パスワードも含まれるという。</td>
       </tr></tbody>
   </table>
   </div>
 </section>
 
 <footer>
-  <span>最終更新: 2026年12月17日 14:57 JST</span>
+  <span>最終更新: 2026年12月18日 14:29 JST</span>
   <span>情報源: JVN iPedia / JPCERT/CC / IPA / SecurityNext</span>
 </footer>
 
