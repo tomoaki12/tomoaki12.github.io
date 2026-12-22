@@ -78,14 +78,14 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
   </div>
   <div class="stats">
     <div class="stat danger"><div class="n">0</div><div class="l">高深刻度</div></div>
-    <div class="stat warn"><div class="n">72</div><div class="l">脆弱性</div></div>
+    <div class="stat warn"><div class="n">73</div><div class="l">脆弱性</div></div>
     <div class="stat info"><div class="n">20</div><div class="l">ニュース</div></div>
   </div>
 </header>
 
 <!-- タブ -->
 <div class="tabs">
-  <button class="tab active" onclick="switchTab('vuln',this)">⚠️ 脆弱性情報 <span class="cnt">72</span></button>
+  <button class="tab active" onclick="switchTab('vuln',this)">⚠️ 脆弱性情報 <span class="cnt">73</span></button>
   <button class="tab" onclick="switchTab('news',this)">📰 ニュース <span class="cnt">20</span></button>
 </div>
 
@@ -104,6 +104,20 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
       <th>日付</th><th>ソース</th><th>タイトル / CVE</th><th>深刻度</th><th>概要</th>
     </tr></thead>
     <tbody>
+      <tr data-sev="" data-src="JVN">
+        <td class="date">2026-12-22</td>
+        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
+        <td class="title-cell"><a href="https://jvn.jp/jp/JVN87281170/" target="_blank" rel="noopener">Movable Typeにおける複数の脆弱性</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc">シックス・アパート株式会社が提供するMovable Typeには、複数の脆弱性が存在します。</td>
+      </tr>
+      <tr data-sev="" data-src="JVN">
+        <td class="date">2026-12-22</td>
+        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
+        <td class="title-cell"><a href="https://jvn.jp/jp/JVN76673568/" target="_blank" rel="noopener">WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc">Yoast BVが提供するWordPress用プラグインYoast SEO Freeには、権限チェック欠如の脆弱性が存在します。</td>
+      </tr>
       <tr data-sev="" data-src="JVN">
         <td class="date">2026-12-21</td>
         <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
@@ -229,20 +243,6 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td class="title-cell"><a href="https://jvn.jp/jp/JVN73724633/" target="_blank" rel="noopener">サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性</a><div class="cve-row"></div></td>
         <td><span class="na">—</span></td>
         <td class="desc">サイボウズ株式会社が提供するサイボウズ リモートサービスには、重要な機能に対する認証の欠如の脆弱性が存在します。</td>
-      </tr>
-      <tr data-sev="" data-src="JVN">
-        <td class="date">2026-12-14</td>
-        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
-        <td class="title-cell"><a href="https://jvn.jp/jp/JVN40700717/" target="_blank" rel="noopener">決済ナビEC-CUBE決済モジュールにおける複数の脆弱性</a><div class="cve-row"></div></td>
-        <td><span class="na">—</span></td>
-        <td class="desc">みずほファクター株式会社が提供する決済ナビEC-CUBE決済モジュールには、複数の脆弱性が存在します。</td>
-      </tr>
-      <tr data-sev="" data-src="JVN">
-        <td class="date">2026-12-11</td>
-        <td><span class="src-badge" style="border-color:#79c0ff;color:#79c0ff">JVN</span></td>
-        <td class="title-cell"><a href="https://jvn.jp/vu/JVNVU95465400/" target="_blank" rel="noopener">東芝テック製複合機における安全ではない初期設定の問題</a><div class="cve-row"></div></td>
-        <td><span class="na">—</span></td>
-        <td class="desc">東芝テック株式会社が提供する複数の複合機には、安全ではない初期設定の問題が存在します。</td>
       </tr>
       <tr data-sev="" data-src="JPCERT 注意喚起">
         <td class="date">2026-12-18</td>
@@ -455,6 +455,13 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td class="desc">JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開</td>
       </tr>
       <tr data-sev="" data-src="IPA 脆弱性">
+        <td class="date">2026-12-22</td>
+        <td><span class="src-badge" style="border-color:#d29922;color:#d29922">IPA 脆弱性</span></td>
+        <td class="title-cell"><a href="https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html" target="_blank" rel="noopener">「Movable Type」における複数の脆弱性について（JVN#87281170）</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc"></td>
+      </tr>
+      <tr data-sev="" data-src="IPA 脆弱性">
         <td class="date">2026-12-18</td>
         <td><span class="src-badge" style="border-color:#d29922;color:#d29922">IPA 脆弱性</span></td>
         <td class="title-cell"><a href="https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html" target="_blank" rel="noopener">Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)</a><div class="cve-row"></div></td>
@@ -624,6 +631,24 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
     </tr></thead>
     <tbody>
       <tr data-src="SecurityNext">
+        <td class="date">2026-12-22</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194507" target="_blank" rel="noopener">データウェアハウス製品「Netezza Appliance」で200件超の脆弱性を修正</a></td>
+        <td class="desc">IBMは、データウェアハウス製品「IBM Netezza Appliance」のセキュリティアップデートを公開した。すでに悪用が確認されているサードパーティ製ソフトウェアの脆弱性も含め、200件以上に対応している。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-22</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194534" target="_blank" rel="noopener">システム管理ツール「Webmin」に認証回避の脆弱性</a></td>
+        <td class="desc">ウェブベースのシステム管理ツール「Webmin」に深刻な脆弱性が明らかとなった。一定条件のもと、認証なしにリモートからroot権限を取得されるおそれがあるという。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-22</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194515" target="_blank" rel="noopener">ヤマハ製の無線LANアクセスポイント7モデルに脆弱性</a></td>
+        <td class="desc">ヤマハ製の無線LANアクセスポイントに複数の脆弱性が判明した。管理画面において不正な操作が行われたり、任意のコードを実行されるおそれがある。</td>
+      </tr>
+      <tr data-src="SecurityNext">
         <td class="date">2026-12-21</td>
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/194478" target="_blank" rel="noopener">Acronis、バックアッププラグインの複数脆弱性を修正 - 一部悪用も</a></td>
@@ -646,6 +671,30 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/194495" target="_blank" rel="noopener">米当局、悪用脆弱性リストに新規10件 - 8件は「MiCollab」関連</a></td>
         <td class="desc">米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、現地時間2026年12月18日、「悪用が確認された脆弱性カタログ（KEV）」に10件の脆弱性を追加した。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-21</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194501" target="_blank" rel="noopener">「Dell ThinOS」に深刻な脆弱性 - 10月の更新で対処</a></td>
+        <td class="desc">Dellは、シンクライアント向けOS「Dell ThinOS」に複数の深刻な脆弱性があることを明らかにした。認証なしにリモートからコードを実行されるおそれがある。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-21</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194509" target="_blank" rel="noopener">ConnectWiseのバックアップ製品に深刻な脆弱性 - 認証回避のおそれ</a></td>
+        <td class="desc">ConnectWiseのバックアップ関連製品に深刻な脆弱性が明らかとなった。認証なしにリモートからコマンドを実行されるおそれがあるという。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-21</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194208" target="_blank" rel="noopener">通販サイトで個人情報流出、大半は2013年以前のデータ - ラコステ</a></td>
+        <td class="desc">ラコステジャパンは、公式オンラインストアにおいて顧客の個人情報が流出したことを明らかにした。</td>
+      </tr>
+      <tr data-src="SecurityNext">
+        <td class="date">2026-12-21</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194122" target="_blank" rel="noopener">開発終了の「Apache Submarine」に脆弱性 - 修正予定なし</a></td>
+        <td class="desc">ディープラーニング（深層学習）のアプリケーション開発を支援する「Apache Submarine」に深刻な脆弱性が明らかとなった。開発は終了しており、修正版の提供予定はない。</td>
       </tr>
       <tr data-src="SecurityNext">
         <td class="date">2026-12-20</td>
@@ -700,55 +749,13 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/194446" target="_blank" rel="noopener">VMware製品にKubernetes由来のクリティカル脆弱性 - 回避策を案内</a></td>
         <td class="desc">Broadcomは、コンテナ管理基盤「Kubernetes」の脆弱性がVMwareの複数製品に影響を及ぼすことを明らかにした。修正パッチの提供に先立ち、回避策を案内している。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-18</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194414" target="_blank" rel="noopener">「コナミスタイル」、登録者や配送先が流出した可能性</a></td>
-        <td class="desc">コナミデジタルエンタテインメントが運営する通販サイト「コナミスタイル」が不正アクセスを受け、顧客の個人情報が流出した可能性があることがわかった。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-18</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194020" target="_blank" rel="noopener">サービス申込システムから本人確認書類が流出 - 北陸電力G会社</a></td>
-        <td class="desc">北陸電力送配電は、電力メーター情報発信サービス申込システムが侵害され、顧客の本人確認書類が流出したことを明らかにした。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-17</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194322" target="_blank" rel="noopener">米当局、悪用確認の脆弱性22件に注意喚起 - 18件は対応期限を3日後に</a></td>
-        <td class="desc">米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は現地時間2026年12月16日、「悪用が確認された脆弱性カタログ（KEV）」に22件の脆弱性を追加した。このうち18件は対応期限を3日後とするなど早急な対応を求めている。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-17</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194356" target="_blank" rel="noopener">「Barracuda ESG」に脆弱性、悪用も確認 - 修正や侵害調査を</a></td>
-        <td class="desc">メールセキュリティ製品「Barracuda Email Security Gateway（ESG）」に深刻な脆弱性が判明した。すでに脆弱性が悪用されており、root権限の取得やログの削除が確認されている。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-17</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194345" target="_blank" rel="noopener">「PHP」に深刻な脆弱性 - 12月17日に修正版を公開予定</a></td>
-        <td class="desc">プログラミング言語「PHP」のセキュリティチームは、12月17日に深刻な脆弱性を修正するアップデートを公開する予定であることを明らかにした。利用者に注意を呼びかけている。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-17</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194330" target="_blank" rel="noopener">Cisco製FWのVPN機能に脆弱性、すでに悪用も - 9月の強化版で対処</a></td>
-        <td class="desc">Cisco Systemsは、ファイアウォール製品のVPN機能に深刻な脆弱性があり、すでに悪用されていることを明らかにした。9月に公開したセキュリティ強化版で対策を講じていたという。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-17</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194335" target="_blank" rel="noopener">「Drupal」に脆弱性、悪用も - サポート終了直後の「同10」にも修正版</a></td>
-        <td class="desc">コンテンツ管理システム「Drupal」で、アクセスが制限された情報を認証なしに取得されるおそれがある脆弱性が明らかとなった。すでに攻撃への悪用が確認されている。</td>
       </tr></tbody>
   </table>
   </div>
 </section>
 
 <footer>
-  <span>最終更新: 2026年12月21日 14:45 JST</span>
+  <span>最終更新: 2026年12月22日 15:46 JST</span>
   <span>情報源: JVN iPedia / JPCERT/CC / IPA / SecurityNext</span>
 </footer>
 
