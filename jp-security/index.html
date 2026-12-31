@@ -77,15 +77,15 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
     <p>JVN / JPCERT/CC / IPA / SecurityNext ― 日本関連セキュリティ情報</p>
   </div>
   <div class="stats">
-    <div class="stat danger"><div class="n">33</div><div class="l">高深刻度</div></div>
-    <div class="stat warn"><div class="n">121</div><div class="l">脆弱性</div></div>
+    <div class="stat danger"><div class="n">39</div><div class="l">高深刻度</div></div>
+    <div class="stat warn"><div class="n">151</div><div class="l">脆弱性</div></div>
     <div class="stat info"><div class="n">20</div><div class="l">ニュース</div></div>
   </div>
 </header>
 
 <!-- タブ -->
 <div class="tabs">
-  <button class="tab active" onclick="switchTab('vuln',this)">⚠️ 脆弱性情報 <span class="cnt">121</span></button>
+  <button class="tab active" onclick="switchTab('vuln',this)">⚠️ 脆弱性情報 <span class="cnt">151</span></button>
   <button class="tab" onclick="switchTab('news',this)">📰 ニュース <span class="cnt">20</span></button>
 </div>
 
@@ -104,355 +104,565 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
       <th>日付</th><th>ソース</th><th>タイトル / CVE</th><th>深刻度</th><th>概要</th>
     </tr></thead>
     <tbody>
-      <tr data-sev="High 8.1" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
+      <tr data-sev="Critical 10" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
         <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049942.html" target="_blank" rel="noopener">GROWIにおける権限チェックの欠如の脆弱性</a><div class="cve-row">CVE-2026-158844</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.1</span></td>
-        <td class="desc">株式会社GROWIが提供するGROWIには、次の脆弱性が存在します。  招待ユーザー有効化APIにおける権限チェックの欠如（CWE-862） - CVE-2026-158844  開発者によると、現時点で本脆弱性の悪用の事実までは確認されていないものの、悪用が疑われる事象が報告されているとのことです。  この脆弱性情報は、株式会社ベルコア・コンサルティング 高橋 柊 氏が製品開発者に直接報告し、製</td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050154.html" target="_blank" rel="noopener">TrellixのEndpoint Security (HX) Serverにおけるスプーフィングによる認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-107101, CVE-2026-107101, CVE-2026-107101</div></td>
+        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 10</span></td>
+        <td class="desc">HXバージョン10.0.5には、ホストヘッダーインジェクションを介して認証をバイパスできる脆弱性が存在します。これにより、攻撃者が保護された情報を取得できる可能性があります。</td>
       </tr>
-      <tr data-sev="High 7.5" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
+      <tr data-sev="Critical 9.1" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
         <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049941.html" target="_blank" rel="noopener">サーバ製品におけるiLOの脆弱性(CVE-2026-65206他)による影響について</a><div class="cve-row">CVE-2026-65204, CVE-2026-65205, CVE-2026-65206, CVE-2026-65207, CVE-2026-65208, CVE-2026-65209</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.5</span></td>
-        <td class="desc">iLOファームウェアの脆弱性(CVE-2026-65206他)が見つかりました。 これらの脆弱性により、サービス運用妨害(DoS)、認証回避の攻撃を受けるおそれがあります。</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049940.html" target="_blank" rel="noopener">Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性</a><div class="cve-row">CVE-2026-158846</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">フェンリル株式会社が提供するSleipnir Mobile for iPhone / iPadには、次の脆弱性が存在します。 ユーザーインターフェースにおいて偽のアドレスバーなどを表示される（CWE-451） - CVE-2026-158846 この脆弱性情報は、下記の方が製品開発者に直接報告し、製品開発者との調整を経て、製品利用者への周知を目的にJVNでの公表に至りました。 報告者：Moch. </td>
-      </tr>
-      <tr data-sev="High 7" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049939.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft 365 Copilot等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性</a><div class="cve-row">CVE-2026-141575, CVE-2026-141575</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7</span></td>
-        <td class="desc">Microsoft Graphics Componentのヒープベースのバッファオーバーフローにより、権限を持つ攻撃者がローカルでコードを実行できる可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.8" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049938.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft 365 Copilot等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性</a><div class="cve-row">CVE-2026-141576, CVE-2026-141576</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
-        <td class="desc">Microsoftのグラフィックスコンポーネントにおけるヒープベースのバッファオーバーフローにより、認証された攻撃者がローカルでコードを実行できる可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.8" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049937.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft 365 Copilot等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性</a><div class="cve-row">CVE-2026-141577, CVE-2026-141577</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
-        <td class="desc">Microsoft Graphics コンポーネントにおけるヒープベースのバッファオーバーフローにより、認証された攻撃者がローカルでコードを実行できる可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.8" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049936.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft 365 Copilot等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性</a><div class="cve-row">CVE-2026-141578, CVE-2026-141578</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
-        <td class="desc">Microsoft Graphics Componentのヒープベースのバッファオーバーフローにより、認証された攻撃者がローカル環境でコードを実行できる可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049935.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft 365 Copilot等の複数製品におけるNULL ポインタデリファレンスに関する脆弱性</a><div class="cve-row">CVE-2026-141579, CVE-2026-141579</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7</span></td>
-        <td class="desc">Microsoft Graphics Componentにおけるヌルポインタデリファレンスの脆弱性により、認可された攻撃者がローカルでコードを実行できる可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.8" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049934.html" target="_blank" rel="noopener">マイクロソフトのPowerShellにおける隔離または分類に関する脆弱性</a><div class="cve-row">CVE-2026-141674, CVE-2026-141674</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
-        <td class="desc">Microsoft PowerShell における不適切な分離または区画化により、認可された攻撃者がローカルでセキュリティ機能を回避できる可能性があります。</td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050153.html" target="_blank" rel="noopener">TrellixのEndpoint Security (HX) Serverにおける代替パスまたはチャネルを使用した認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-107105, CVE-2026-107105, CVE-2026-107105</div></td>
+        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.1</span></td>
+        <td class="desc">認証されていないリモート攻撃者がHX Console 10.0.5にアクセスできる場合、特別に細工されたデータをHXコンソールに送信することで、アプリケーション全体のすべての認可制御を回避する可能性があります。この回避により、制限なく任意のファイルをセキュリティコンテンツの更新ディレクトリにアップロードできるようになります。</td>
       </tr>
       <tr data-sev="Critical 9.8" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
+        <td class="date">2026-12-31</td>
         <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049933.html" target="_blank" rel="noopener">マイクロソフトのPowerShellにおける指定されたタイプの入力に対する不適切な検証に関する脆弱性</a><div class="cve-row">CVE-2026-142658, CVE-2026-142658</div></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050152.html" target="_blank" rel="noopener">TrellixのEndpoint Security (HX) Serverにおけるサーバサイドのリクエストフォージェリの脆弱性</a><div class="cve-row">CVE-2026-13403, CVE-2026-13403, CVE-2026-13403</div></td>
         <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.8</span></td>
-        <td class="desc">Microsoft PowerShellの不適切な入力検証により、認可されていない攻撃者がネットワーク経由でコードを実行できる可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.5" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049932.html" target="_blank" rel="noopener">マイクロソフトのPowerShellにおけるTime-of-check Time-of-use (TOCTOU) 競合状態の脆弱性</a><div class="cve-row">CVE-2026-142659, CVE-2026-142659</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.5</span></td>
-        <td class="desc">Microsoft PowerShellにおけるチェック時と使用時の時間差（TOCTOU）レースコンディションの脆弱性により、認可された攻撃者がネットワーク経由で権限を昇格させることが可能となります。</td>
+        <td class="desc">認証されていないユーザーが Trellix HX Console 10.0.5 上で任意のコマンドを実行できます。これは、PDF生成エンドポイントが公開されており、任意のコードを含むクエリパラメータを提供することで認証なしにアクセスでき、サーバーサイドリクエストフォージェリを引き起こすためです。</td>
       </tr>
       <tr data-sev="Medium 5.5" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
+        <td class="date">2026-12-31</td>
         <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049931.html" target="_blank" rel="noopener">マイクロソフトのvisual studio 2017等の複数製品における認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-142661, CVE-2026-142661</div></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050151.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における情報漏えいに関する脆弱性</a><div class="cve-row">CVE-2026-113927, CVE-2026-113927</div></td>
         <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
-        <td class="desc">Visual Studioの不適切なアクセス制御により、認可された攻撃者がローカルで情報を開示できる可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.2" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049930.html" target="_blank" rel="noopener">マイクロソフトのSQL Server 2017等の複数製品における入力確認に関する脆弱性</a><div class="cve-row">CVE-2026-142733, CVE-2026-142733</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.2</span></td>
-        <td class="desc">SQL Serverの不適切な入力検証により、認可された攻撃者がネットワーク経由で権限を昇格させることが可能です。</td>
-      </tr>
-      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049929.html" target="_blank" rel="noopener">マイクロソフトのvisual studio 2017等の複数製品における複数の脆弱性</a><div class="cve-row">CVE-2026-142743, CVE-2026-142743</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
-        <td class="desc">Visual Studioにおけるバッファオーバーリードの脆弱性により、認証された攻撃者がローカルで情報を開示できる可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.8" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049928.html" target="_blank" rel="noopener">マイクロソフトのvisual studio 2019等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性</a><div class="cve-row">CVE-2026-142749, CVE-2026-142749</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
-        <td class="desc">Visual Studioのヒープベースのバッファオーバーフローにより、認証された攻撃者がローカルで権限を昇格させることが可能となります。</td>
-      </tr>
-      <tr data-sev="High 7" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049927.html" target="_blank" rel="noopener">マイクロソフトのvisual studio 2022等の複数製品における解放済みメモリの使用に関する脆弱性</a><div class="cve-row">CVE-2026-142750, CVE-2026-142750</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7</span></td>
-        <td class="desc">Visual StudioにおけるUse after freeの脆弱性により、権限を持つ攻撃者はローカル環境で特権を昇格させることが可能です。</td>
-      </tr>
-      <tr data-sev="High 7" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049926.html" target="_blank" rel="noopener">マイクロソフトのvisual studio 2019等の複数製品における解放済みメモリの使用に関する脆弱性</a><div class="cve-row">CVE-2026-142751, CVE-2026-142751</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7</span></td>
-        <td class="desc">Visual Studio における Use After Free の脆弱性により、権限を持つ攻撃者がローカル環境で権限を昇格させることが可能です。</td>
-      </tr>
-      <tr data-sev="High 7" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049925.html" target="_blank" rel="noopener">マイクロソフトのvisual studio 2022等の複数製品における解放済みメモリの使用に関する脆弱性</a><div class="cve-row">CVE-2026-142752, CVE-2026-142752</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7</span></td>
-        <td class="desc">Visual StudioにおけるUse after freeの脆弱性により、正規の攻撃者がローカルで権限を昇格させることが可能です。</td>
-      </tr>
-      <tr data-sev="High 7" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049924.html" target="_blank" rel="noopener">マイクロソフトのvisual studio 2017等の複数製品における解放済みメモリの使用に関する脆弱性</a><div class="cve-row">CVE-2026-142753, CVE-2026-142753</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7</span></td>
-        <td class="desc">Visual StudioにおけるUse after freeの脆弱性により、認証済みの攻撃者がローカルで権限を昇格させることが可能です。</td>
-      </tr>
-      <tr data-sev="High 7" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049923.html" target="_blank" rel="noopener">マイクロソフトのvisual studio 2019等の複数製品における解放済みメモリの使用に関する脆弱性</a><div class="cve-row">CVE-2026-142754, CVE-2026-142754</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7</span></td>
-        <td class="desc">Visual Studioの解放後使用（Use after free）により、認可された攻撃者がローカル環境で権限を昇格させることが可能となる。</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049922.html" target="_blank" rel="noopener">マイクロソフトのSQL Server 2017等の複数製品におけるSQL インジェクションの脆弱性</a><div class="cve-row">CVE-2026-142755, CVE-2026-142755</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">SQL ServerにおけるSQLコマンドで使用される特殊要素の不適切な無害化（『SQLインジェクション』）により、認証済みの攻撃者がネットワークを介して権限を昇格させることが可能となります。</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049921.html" target="_blank" rel="noopener">マイクロソフトのSQL Server 2017等の複数製品におけるSQL インジェクションの脆弱性</a><div class="cve-row">CVE-2026-142756, CVE-2026-142756</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">SQL ServerにおけるSQLコマンドで使用される特殊要素が不適切に無効化される（「SQLインジェクション」）ため、認可された攻撃者がネットワークを介して権限を昇格させることが可能になります。</td>
-      </tr>
-      <tr data-sev="Medium 5.3" data-src="JVN iPedia">
-        <td class="date">2026-12-28</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049920.html" target="_blank" rel="noopener">マイクロソフトのSQL Server 2025における境界外読み取りに関する脆弱性</a><div class="cve-row">CVE-2026-142757, CVE-2026-142757</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.3</span></td>
-        <td class="desc">SQL Serverの境界外読み取りにより、認証された攻撃者がネットワークを介して情報を漏洩させる可能性があります。</td>
-      </tr>
-      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049906.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品におけるヒープインスペクションに関する脆弱性</a><div class="cve-row">CVE-2026-112657, CVE-2026-112657</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
-        <td class="desc">メモリの処理を改善し、メモリの初期化に関する問題に対処しました。この問題は、iOS 26.7.2およびiPadOS 26.7.2、iOS 27.2およびiPadOS 27.2、macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2、tvOS 27.2、visionOS 27.2、watchOS 27.2で修正されています。アプリ</td>
-      </tr>
-      <tr data-sev="Medium 6.5" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000210.html" target="_blank" rel="noopener">Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性</a><div class="cve-row">CVE-2026-157056</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.5</span></td>
-        <td class="desc">地方公共団体情報システム機構が提供するAndroidアプリ「JPKI利用者ソフト」には、次の脆弱性が存在します。 入力リストによる制限が不十分（CWE-183）- CVE-2026-157056 この脆弱性情報は、以下の方が製品開発者に直接報告し、製品開発者との調整を経て、製品利用者への周知を目的にJVNでの公表に至りました。 報告者：GMO Flatt Security株式会社 RyotaK 氏</td>
-      </tr>
-      <tr data-sev="High 7" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049919.html" target="_blank" rel="noopener">アップルのmacOSにおける競合状態に関する脆弱性</a><div class="cve-row">CVE-2026-112589, CVE-2026-112589</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7</span></td>
-        <td class="desc">シンボリックリンクの処理を改善することで、競合状態に対処しました。この問題はmacOS Golden Gate 27.3で修正されています。この脆弱性により、アプリがroot権限を取得できる可能性がありました。</td>
-      </tr>
-      <tr data-sev="Medium 4.7" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049918.html" target="_blank" rel="noopener">アップルのmacOSにおける競合状態に関する脆弱性</a><div class="cve-row">CVE-2026-112590, CVE-2026-112590</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.7</span></td>
-        <td class="desc">競合状態はロック機構の改善によって対処されました。この問題は macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4 で修正されています。アプリがサービス拒否（DoS）を引き起こす可能性があります。</td>
-      </tr>
-      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049917.html" target="_blank" rel="noopener">アップルのmacOSにおける型の取り違えに関する脆弱性</a><div class="cve-row">CVE-2026-112591, CVE-2026-112591</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
-        <td class="desc">型の混同の問題は、改善されたチェックにより対処されました。この問題は macOS Golden Gate 27.3、macOS Sequoia 15.8.4、および macOS Tahoe 26.7.4 で修正されています。アプリケーションは予期しないシステムの終了を引き起こす可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049916.html" target="_blank" rel="noopener">アップルのmacOSにおける解放済みメモリの使用に関する脆弱性</a><div class="cve-row">CVE-2026-112592, CVE-2026-112592</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
-        <td class="desc">メモリ管理の改善により、use-after-free の問題が対処されました。この問題は macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4 で修正されています。アプリケーションが予期しないシステム終了を引き起こしたり、カーネルメモリを破損させたりする可能性があります。</td>
-      </tr>
-      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049915.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外読み取りに関する脆弱性</a><div class="cve-row">CVE-2026-112631, CVE-2026-112631</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
-        <td class="desc">範囲外読み取りの問題は、境界チェックの改善により対処されました。この問題は、iOS 26.7.2およびiPadOS 26.7.2、iOS 27.2およびiPadOS 27.2、macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2で修正されています。悪意を持って作成された画像を処理すると、プロセスのメモリが漏洩する可能性がありま</td>
-      </tr>
-      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049914.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における不正な認証に関する脆弱性</a><div class="cve-row">CVE-2026-112635, CVE-2026-112635</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
-        <td class="desc">認証の問題は、状態管理の改善により対処されました。この問題はiOS 27.2およびiPadOS 27.2、さらにiPadOS 26.7.4で修正されています。アプリが機密ユーザーデータにアクセスできる可能性があります。</td>
-      </tr>
-      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049913.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外読み取りに関する脆弱性</a><div class="cve-row">CVE-2026-112636, CVE-2026-112636</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
-        <td class="desc">境界チェックの改善により、範囲外読み取りの問題が対処されました。この問題は、iOS 16.7.2およびiPadOS 16.7.2、iOS 17.2およびiPadOS 17.2、macOS Golden Gate 13.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7.2で修正されています。悪意を持って細工された画像を処理すると、プロセスメモリの情報が漏洩する可能性があ</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049912.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-112641, CVE-2026-112641</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">境界外書き込みの問題は、メモリ処理の改善により対処されました。この問題は、iOS 16.7.2およびiPadOS 16.7.2、iOS 17.2およびiPadOS 17.2、macOS Golden Gate 13.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7.2で修正されています。悪意を持って細工された画像を処理すると、予期しないアプリケーションが終了する可能性</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049911.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-112644, CVE-2026-112644</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">境界外書き込みの問題は、入力検証の改善によって対処されました。この問題は、iOS 26.7.2およびiPadOS 26.7.2、iOS 27.2およびiPadOS 27.2、macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2で修正されています。悪意を持って細工された画像を処理すると、メモリ破損が発生する可能性があります。</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049910.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-112645, CVE-2026-112645</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">入力検証の改善により、境界外書き込みの問題が対処されました。この問題は、iOS 16.7.2 および iPadOS 16.7.2、iOS 17.2 および iPadOS 17.2、macOS Golden Gate 17.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7.2で修正されています。悪意を持って細工された画像を処理すると、メモリ破損が発生する可能性があります</td>
-      </tr>
-      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049909.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における初期化されていないリソースの使用に関する脆弱性</a><div class="cve-row">CVE-2026-112648, CVE-2026-112648</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
-        <td class="desc">初期化されていないメモリの問題は、メモリ初期化の改善によって対処されました。この問題は iOS 26.7.2 および iPadOS 26.7.2、iOS 27.2 および iPadOS 27.2、macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2 で修正されています。悪意を持って細工された画像を処理すると、プロセスメモリの情</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049908.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-112649, CVE-2026-112649</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">入力検証の改善により、境界外書き込みの問題は対処されました。この問題は、iOS 26.7.2 および iPadOS 26.7.2、iOS 27.2 および iPadOS 27.2、macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2 で修正されています。悪意を持って細工された画像を処理すると、メモリ破損が発生する可能性がありま</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049907.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-112650, CVE-2026-112650</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">境界外書き込みの問題は、入力検証の改善により対処されました。この問題は、iOS 16.7.2およびiPadOS 16.7.2、iOS 17.2およびiPadOS 17.2、macOS Golden Gate 13.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7.2で修正されています。悪意を持って細工された画像を処理すると、メモリ破損が発生する可能性があります。</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049905.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-112661, CVE-2026-112661</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">境界外書き込みの問題は、改良された境界チェックによって対処されました。この問題は、iOS 16.7.2 および iPadOS 16.7.2、iOS 17.2 および iPadOS 17.2、macOS Golden Gate 13.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7.2、visionOS 1.2 で修正されています。悪意を持って細工された画像を処理した場</td>
-      </tr>
-      <tr data-sev="High 7.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049904.html" target="_blank" rel="noopener">アップルのmacOSにおける境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-112663, CVE-2026-112663</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
-        <td class="desc">境界外書き込みの問題は、強化された境界チェックによって対処されました。この問題は macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2 で修正されています。この問題により、アプリケーションが予期しないシステム終了を引き起こしたり、カーネルメモリを破損させたりする可能性があります。</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049903.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-112664, CVE-2026-112664</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">境界外書き込みの問題は、境界チェックを改善することで対処されました。この問題は、iOS 16.7.2およびiPadOS 16.7.2、iOS 17.2およびiPadOS 17.2、macOS Golden Gate 13.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7.2、tvOS 17.2、visionOS 17.2で修正されています。悪意を持って細工された画像を</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049902.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品におけるバッファエラーの脆弱性</a><div class="cve-row">CVE-2026-112667, CVE-2026-112667</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">バッファオーバーフローの問題は、改善されたメモリ管理によって対処されました。この問題は、iOS 26.7.2およびiPadOS 26.7.2、iOS 27.2およびiPadOS 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.2で修正されています。悪意を持って細工された画像を処理すると、プロセスのメモリが破損する可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049901.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における権限管理に関する脆弱性</a><div class="cve-row">CVE-2026-112674, CVE-2026-112674</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
-        <td class="desc">追加の制限を設けることで権限の問題に対処しました。この問題はiPadOS 16.7.4、macOS Golden Gate 12.2、macOS Sequoia 15.8.4、macOS Tahoe 16.7.4で修正されています。アプリがroot権限を取得できる可能性がありました。</td>
-      </tr>
-      <tr data-sev="High 7.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049900.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-112694, CVE-2026-112694</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
-        <td class="desc">境界チェックの改善により、境界外書き込みの問題が対処されました。この問題は、iOS 27.2、iPadOS 27.2、iPadOS 26.7.4、macOS Golden Gate 27.2、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.2、visionOS 27.2、および watchOS 27.2で修正されています。この問題により、アプリが予期</td>
-      </tr>
-      <tr data-sev="Medium 6.2" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049899.html" target="_blank" rel="noopener">アップルのmacOSにおけるパストラバーサルの脆弱性</a><div class="cve-row">CVE-2026-113884, CVE-2026-113884</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.2</span></td>
-        <td class="desc">パス処理の問題は検証の改善によって対処されました。この問題はmacOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4で修正されています。物理的に近くにいる攻撃者が、許可されていないファイルを読み取る可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049898.html" target="_blank" rel="noopener">アップルのmacOSにおけるリンク解釈に関する脆弱性</a><div class="cve-row">CVE-2026-113885, CVE-2026-113885</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
-        <td class="desc">この問題は、シンボリックリンクの取り扱いを改善することによって対処されました。この問題はmacOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4で修正されています。アプリがroot権限を取得する可能性があります。</td>
-      </tr>
-      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049897.html" target="_blank" rel="noopener">アップルのmacOSにおける情報漏えいに関する脆弱性</a><div class="cve-row">CVE-2026-113887, CVE-2026-113887</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
-        <td class="desc">この問題はアクセス制限の強化によって対処されました。この問題はmacOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4で修正されています。アプリが機密性の高いユーザーデータにアクセスできる可能性がありました。</td>
-      </tr>
-      <tr data-sev="Medium 6.2" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049896.html" target="_blank" rel="noopener">アップルのmacOSにおける境界外読み取りに関する脆弱性</a><div class="cve-row">CVE-2026-113888, CVE-2026-113888</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.2</span></td>
-        <td class="desc">境界外読み取りは、改良された境界チェックにより対処されました。この問題は macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4 で修正されています。権限のないユーザーが制限されたカーネルメモリを読み取る可能性がありました。</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049895.html" target="_blank" rel="noopener">アップルのmacOSにおける境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-113889, CVE-2026-113889</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">境界チェックの改善により、バッファオーバーフロー書き込みの問題が修正されました。この問題はmacOS Golden Gate 27.3で解決されています。悪意のある細工が施されたExFATボリュームを処理すると、アプリが予期せず終了する可能性があります。</td>
+        <td class="desc">この問題は、機密情報の改訂処理を改善することで対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.3で修正されています。アプリが機密のカーネル状態を</td>
       </tr>
       <tr data-sev="High 7.7" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050147.html" target="_blank" rel="noopener">アップルのmacOS等の複数製品における境界外読み取りに関する脆弱性</a><div class="cve-row">CVE-2026-132361, CVE-2026-132361</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.7</span></td>
+        <td class="desc">この問題は強化されたメモリ保護によって対処されました。この問題はSafari 27.3およびmacOS Golden Gate 27.3で修正されています。任意の読み書き権限を持つ攻撃者がポインター認証を回避できる可能性があります。</td>
+      </tr>
+      <tr data-sev="High 7.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050146.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における権限管理に関する脆弱性</a><div class="cve-row">CVE-2026-132369, CVE-2026-132369</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
+        <td class="desc">ロジックの問題は、改良されたチェックにより修正されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3、tvOS 27.3、visionOS 27.3、およびwatchOS 27.3で修正されています。この問題により、アプリが権限を昇格させる可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050145.html" target="_blank" rel="noopener">アップルのmacOS等の複数製品における保護メカニズムの不具合に関する脆弱性</a><div class="cve-row">CVE-2026-132374, CVE-2026-132374</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
+        <td class="desc">ロジックの問題は改善されたチェックによって対処されました。この問題はSafari 27.3およびmacOS Golden Gate 27.3で修正されています。アプリがGatekeeperのチェックを回避する可能性があります。</td>
+      </tr>
+      <tr data-sev="Low 3.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050144.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品におけるパストラバーサルの脆弱性</a><div class="cve-row">CVE-2026-132382, CVE-2026-132382</div></td>
+        <td><span class="sev-badge" style="border-color:#3fb950;color:#3fb950">Low 3.3</span></td>
+        <td class="desc">パス処理の問題は、検証の強化によって対処されました。この問題は、iOS 27.3、iPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、visionOS 27.3で修正されています。この問題により、アプリがファイルシステムの保護された部分を変更できる可能性がありました。</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050143.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における境界外読み取りに関する脆弱性</a><div class="cve-row">CVE-2026-132400, CVE-2026-132400</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">境界外読み取りの問題は、改善された境界チェックによって対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3で修正されています。悪意</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050142.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品におけるバッファエラーの脆弱性</a><div class="cve-row">CVE-2026-132406, CVE-2026-132406</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">この問題は状態管理の改善によって対処されました。この問題はSafari 27.3、iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3、visionOS 27.3で修正されています。悪意のある細工が施されたウェブコンテンツを処理すると、メモリ破損が発生する可能性があります。</td>
+      </tr>
+      <tr data-sev="High 7.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050141.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における解放済みメモリの使用に関する脆弱性</a><div class="cve-row">CVE-2026-132409, CVE-2026-132409</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
+        <td class="desc">メモリ管理の改善により、use-after-freeの問題が解決されました。この問題はHomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、macOS Golden Gate 27.3、tvOS 27.3、visionOS 27.3、watchOS 27.3で修正されています。アプリがroot権限を取得する可能性がありましたが、現在はその問題が解決されていま</td>
+      </tr>
+      <tr data-sev="Medium 6.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050140.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における型の取り違えに関する脆弱性</a><div class="cve-row">CVE-2026-132411, CVE-2026-132411</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.3</span></td>
+        <td class="desc">状態管理の改善によりタイプ混同の問題が解消されました。この問題はSafari 27.3、iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3、visionOS 27.3で修正されています。悪意のある細工が施されたウェブコンテンツを処理すると、予期しない動作が発生する可能性があります。</td>
+      </tr>
+      <tr data-sev="High 7.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050139.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における競合状態に関する脆弱性</a><div class="cve-row">CVE-2026-132413, CVE-2026-132413</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
+        <td class="desc">競合状態は追加の検証によって対処されました。この問題はiOS 27.3、iPadOS 27.3、iPadOS 26.7.4、visionOS 27.3で修正されています。これにより、アプリがサンドボックスを突破する可能性がありましたが、現在は防止されています。</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050138.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における解放済みメモリの使用に関する脆弱性</a><div class="cve-row">CVE-2026-132415, CVE-2026-132415</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">使用後解放（Use-after-free）の問題は、改良されたメモリ管理によって対処されました。この問題はSafari 27.3、iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3、visionOS 27.3で修正されています。悪意を持って細工されたウェブコンテンツを処理すると、メモリ破損が発生する可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050137.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における整数オーバーフローの脆弱性</a><div class="cve-row">CVE-2026-132423, CVE-2026-132423</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
+        <td class="desc">整数オーバーフローは入力検証の改善によって対処されました。この問題はiOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、visionOS 27.3で修正されています。この問題によってアプリが予期しないシステムの終了やプロセスメモリの破損を引き起こす可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050136.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-132434, CVE-2026-132434</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
+        <td class="desc">境界外書き込みの問題は、入力検証の強化により対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3で修正されています。この問題により</td>
+      </tr>
+      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050135.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における不正な認証に関する脆弱性</a><div class="cve-row">CVE-2026-132441, CVE-2026-132441</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
+        <td class="desc">認可の問題は、改良された状態管理によって対処されました。この問題は、HomeViewソフトウェアのバージョン27.3、iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3、tvOS 27.3、visionOS 27.3、およびwatchOS 27.3で修正されています。アプリが機密性の高いユーザーデータにアクセスできる可能性がありました。</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050134.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-132512, CVE-2026-132512</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">境界外書き込みの問題は、改良された境界チェックによって対処されました。この問題は、HomeViewソフトウェアバージョン27.3、Safari 27.3、iOS 27.3およびiPadOS 27.3、macOS Golden Gate 27.3、tvOS 27.3、visionOS 27.3、watchOS 27.3で修正されています。悪意のある細工が施されたウェブコンテンツを処理すると、メモリ破</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050133.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-132513, CVE-2026-132513</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">この問題は改良されたチェックによって対処されました。この問題は Safari 27.3、iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3、および visionOS 27.3 で修正されています。悪意のある細工が施されたウェブコンテンツを処理すると、プロセスメモリが漏洩する可能性があります。</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050132.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における型の取り違えに関する脆弱性</a><div class="cve-row">CVE-2026-132517, CVE-2026-132517</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">型混同の問題は、メモリ処理の改善によって対処されました。この問題は Safari 27.3、iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3、および visionOS 27.3 で修正されています。悪意のある形で細工されたウェブコンテンツを処理することで、メモリ破損が発生する可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 6.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050131.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-132518, CVE-2026-132518</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.5</span></td>
+        <td class="desc">境界外書き込みの問題は、改良された境界チェックで対処されました。この問題はSafari 27.3、iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3、visionOS 27.3で修正されています。悪意を持って細工されたウェブコンテンツを処理すると、予期せぬプロセスクラッシュが発生する可能性があります。</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050130.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-132519, CVE-2026-132519</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">範囲外への書き込みの問題は、境界チェックの改善によって対処されました。この問題は Safari 27.3、iOS 27.3、および iPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、visionOS 27.3 で修正されています。悪意を持って細工されたウェブコンテンツを処理すると、メモリの破損が発生する可能性があります。</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050129.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における解放済みメモリの使用に関する脆弱性</a><div class="cve-row">CVE-2026-132520, CVE-2026-132520</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">メモリ管理の改善により、Use-After-Freeの問題が修正されました。この問題はSafari 27.3、iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3、visionOS 27.3で解決されています。悪意のある細工が施されたウェブコンテンツを処理すると、メモリ破損が発生する可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 6.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050128.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における保護メカニズムの不具合に関する脆弱性</a><div class="cve-row">CVE-2026-145443, CVE-2026-145443</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.5</span></td>
+        <td class="desc">情報漏洩の問題は、状態管理の改善によって対処されました。この問題は、HomeViewソフトウェアバージョン27.3.1、Safari 27.3.1、iOS 27.3.1、iPadOS 27.3.1、macOS Golden Gate 27.3.1、および visionOS 27.3.1で修正されています。ウェブサイトは、プライベートリレーがオンの場合でもユーザーのIPアドレスを特定できる可能性があ</td>
+      </tr>
+      <tr data-sev="High 7.2" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050127.html" target="_blank" rel="noopener">VMwareのVMware Cloud Foundation等の複数製品におけるOS コマンドインジェクションの脆弱性</a><div class="cve-row">CVE-2026-149566, CVE-2026-149566, CVE-2026-149566</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.2</span></td>
+        <td class="desc">VMware vCenterには、sendmailワークフローに認証済みのコマンドインジェクションの脆弱性があります。vCenterへのネットワークアクセス権および管理者権限を持つ悪意のある攻撃者が、vCenter上で任意のコマンドを実行できる可能性があります。以下のバージョンで修正や影響があります。- VMware vCenter 9.1.x.x: 9.1.2.0100で修正済みです。- VMw</td>
+      </tr>
+      <tr data-sev="Medium 6.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050126.html" target="_blank" rel="noopener">PaperCut Software International PtyのPaperCut MF等の複数製品におけるアクセス制御の不十分な粒度に関する脆弱性</a><div class="cve-row">CVE-2026-160616, CVE-2026-160616, CVE-2026-160616</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.5</span></td>
+        <td class="desc">PaperCut MF/NG の外部 API はすべての権限チェックを強制していません。このため、認証済みで特権を持たない攻撃者が API へのネットワークアクセスを利用して、制限された設定や統合設定を変更したり、セキュリティコントロールを削除したりすることが可能になります。</td>
+      </tr>
+      <tr data-sev="Medium 4.9" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050125.html" target="_blank" rel="noopener">PaperCut Software International PtyのPaperCut MF等の複数製品におけるファイル名やパス名の外部制御に関する脆弱性</a><div class="cve-row">CVE-2026-160618, CVE-2026-160618, CVE-2026-160618</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.9</span></td>
+        <td class="desc">PaperCut MFは、外部APIを通じて送信されたスキャンジョブに指定された宛先フォルダを十分に検証していません。スキャン先フォルダのアクションが設定されているサーバーにおいて、特権アクセスとAPIへのネットワークアクセスを持つ攻撃者が、アプリケーションサーバーアカウントで書き込み可能な任意のフォルダに攻撃者が制御する内容のファイルを書き込むことが可能です。</td>
+      </tr>
+      <tr data-sev="Critical 9.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050124.html" target="_blank" rel="noopener">PaperCut Software International PtyのPaperCut MF等の複数製品における信頼できないデータのデシリアライゼーションに関する脆弱性</a><div class="cve-row">CVE-2026-160619, CVE-2026-160619, CVE-2026-160619</div></td>
+        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.8</span></td>
+        <td class="desc">特定の状況下で、PaperCut MFデバイスの統合機能が信頼されていないデータを逆シリアライズします。これにより、ネットワークアクセス権を持ち、かつ機密性の高い場所に細工されたファイルを書き込むことができる認証されていない攻撃者が、アプリケーションサーバーの権限で任意のコードを実行する可能性があります。</td>
+      </tr>
+      <tr data-sev="Critical 9.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050118.html" target="_blank" rel="noopener">PaperCut Software International PtyのPaperCut MF等の複数製品における弱い認証に関する脆弱性</a><div class="cve-row">CVE-2026-94182, CVE-2026-94182, CVE-2026-94182</div></td>
+        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.8</span></td>
+        <td class="desc">PaperCut NG/MFのXML-RPCシステムには認証が脆弱な脆弱性が存在します。特定の状況下で攻撃者が有効なトークンを取得でき、そのトークンを使用して制限された機能を悪用する可能性があります。</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050117.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft Entra IDにおけるセキュリティ決定の信頼できない入力への依存に関する脆弱性</a><div class="cve-row">CVE-2026-109489, CVE-2026-109489</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">Microsoft Entra IDにおけるセキュリティ判断で信頼されていない入力に依存することにより、認可された攻撃者がネットワークを介して権限を昇格させることが可能となります。</td>
+      </tr>
+      <tr data-sev="Critical 9.1" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050116.html" target="_blank" rel="noopener">アップルのmacOSにおける境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-112597, CVE-2026-112597</div></td>
+        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.1</span></td>
+        <td class="desc">境界外書き込みの問題は、改良された境界チェックによって対処されました。この問題は macOS Golden Gate 27.3 および macOS Tahoe 26.7.4 で修正されています。権限のないユーザーが予期しないシステムの終了やデーモンのメモリ破損を引き起こす可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050115.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における境界外読み取りに関する脆弱性</a><div class="cve-row">CVE-2026-113882, CVE-2026-113882</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">境界外読み取りの問題は、改良された境界チェックによって対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.</td>
+      </tr>
+      <tr data-sev="Medium 5.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050114.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における情報漏えいに関する脆弱性</a><div class="cve-row">CVE-2026-113919, CVE-2026-113919</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.5</span></td>
+        <td class="desc">プライバシーの問題は、機密データを移動することで対処されました。この問題はiOS 27.3およびiPadOS 27.3で修正されています。アプリが機密のユーザーデータにアクセスできる可能性がありましたが、現在は対策が講じられています。</td>
+      </tr>
+      <tr data-sev="High 7.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050113.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-113923, CVE-2026-113923</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
+        <td class="desc">境界外書き込みの問題は、改善された境界チェックによって対処されました。この問題は iOS 27.3、iPadOS 27.3、および macOS Golden Gate 27.3 で修正されています。アプリが予期しないシステムの終了を引き起こしたり、カーネルメモリを破損させたりする可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 6.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050112.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における境界外読み取りに関する脆弱性</a><div class="cve-row">CVE-2026-113931, CVE-2026-113931</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.5</span></td>
+        <td class="desc">不正な範囲外読み取りは、境界チェックの改善によって対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、およびwatchOS 27</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050111.html" target="_blank" rel="noopener">アップルのiPadOS等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-113959, CVE-2026-113959</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">境界外書き込みの問題は、改良された境界チェックによって対処されました。本問題はiOS 27.3およびiPadOS 27.3、macOS Golden Gate 27.3で修正されています。悪意を持って細工されたウェブコンテンツを処理すると、メモリ破損が発生する可能性があります。</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050110.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-113973, CVE-2026-113973</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">境界外書き込みの問題は、改善された境界チェックによって対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050109.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における境界外書き込みに関する脆弱性</a><div class="cve-row">CVE-2026-113975, CVE-2026-113975</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">境界外書き込みの問題は、境界チェックの強化によって対処されました。この問題はHomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.3で修</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050108.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における整数オーバーフローの脆弱性</a><div class="cve-row">CVE-2026-113977, CVE-2026-113977</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">整数オーバーフローには、入力検証の強化によって対処されました。この問題は、HomeViewソフトウェア バージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.3で修</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050107.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における整数オーバーフローの脆弱性</a><div class="cve-row">CVE-2026-114001, CVE-2026-114001</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">整数のオーバーフローは、入力検証の改善によって対処されました。この問題はHomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.3で修正さ</td>
+      </tr>
+      <tr data-sev="High 7.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050106.html" target="_blank" rel="noopener">マイクロソフトのAzure AI Foundryにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-116716, CVE-2026-116716</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.5</span></td>
+        <td class="desc">Azure AI Foundryの認可が欠如しているため、未承認の攻撃者がネットワークを通じて情報を漏洩させる可能性があります。</td>
+      </tr>
+      <tr data-sev="Critical 9.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050105.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft DataverseにおけるSQL インジェクションの脆弱性</a><div class="cve-row">CVE-2026-122186, CVE-2026-122186</div></td>
+        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.8</span></td>
+        <td class="desc">Microsoft DataverseにおけるSQLコマンドで使用される特殊な要素の不適切な無害化（「SQLインジェクション」）により、不正な攻撃者がネットワーク上で権限を昇格させることが可能になります。</td>
+      </tr>
+      <tr data-sev="High 7.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050104.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft 365 Copilot等の複数製品における特殊要素の無害化に関する脆弱性</a><div class="cve-row">CVE-2026-124115, CVE-2026-124115</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.5</span></td>
+        <td class="desc">M365 Copilotにおける特殊要素が不適切に無害化されることにより、不正な攻撃者がネットワークを介して情報を開示できる可能性があります。</td>
+      </tr>
+      <tr data-sev="High 7.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050103.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft 365 Copilotにおけるコマンドインジェクションの脆弱性</a><div class="cve-row">CVE-2026-124132, CVE-2026-124132</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.5</span></td>
+        <td class="desc">M365 Copilotにおけるコマンドで使用される特殊要素が適切に無害化されていない（「コマンドインジェクション」の問題）ため、不正な攻撃者がネットワーク上で情報を漏洩させることが可能になります。</td>
+      </tr>
+      <tr data-sev="Critical 9.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050102.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft Purview eDiscoveryにおけるスプーフィングによる認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-125148, CVE-2026-125148</div></td>
+        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.8</span></td>
+        <td class="desc">Microsoft Purview におけるなりすましによる認証バイパスによって、不正な攻撃者がネットワーク上で特権を昇格させることが可能となります。</td>
+      </tr>
+      <tr data-sev="High 7.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050101.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft 365 Copilotにおける情報漏えいに関する脆弱性</a><div class="cve-row">CVE-2026-125457, CVE-2026-125457</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.5</span></td>
+        <td class="desc">M365 Copilotにおける機密情報が未承認の関係者に漏えいすることで、未承認の攻撃者がネットワークを介して情報を開示する可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050100.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における整数オーバーフローの脆弱性</a><div class="cve-row">CVE-2026-132313, CVE-2026-132313</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">整数オーバーフローは入力検証の改善によって対処されました。この問題はHomeViewソフトウェアのバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.3で修正され</td>
+      </tr>
+      <tr data-sev="High 7.1" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050099.html" target="_blank" rel="noopener">アップルのmacOSにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-132317, CVE-2026-132317</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.1</span></td>
+        <td class="desc">この問題は改良されたチェックによって対処されました。macOS Golden Gate 27.3 および macOS Tahoe 26.7.4 で修正されています。この問題により、アプリがユーザーの画面をキャプチャできる可能性があります。</td>
+      </tr>
+      <tr data-sev="Low 3.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050098.html" target="_blank" rel="noopener">アップルのHomeView Software等の複数製品における境界外読み取りに関する脆弱性</a><div class="cve-row">CVE-2026-132330, CVE-2026-132330</div></td>
+        <td><span class="sev-badge" style="border-color:#3fb950;color:#3fb950">Low 3.3</span></td>
+        <td class="desc">境界外読み取りの問題は、境界チェックの改善により対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.3です</td>
+      </tr>
+      <tr data-sev="High 7.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050097.html" target="_blank" rel="noopener">アップルのmacOSにおけるリンク解釈に関する脆弱性</a><div class="cve-row">CVE-2026-132331, CVE-2026-132331</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
+        <td class="desc">この問題はシンボリックリンクの処理を改善することで対処されました。この問題は macOS Golden Gate 27.3、macOS Tahoe 26.7.4 で修正されています。アプリが root 権限を取得する可能性があります。</td>
+      </tr>
+      <tr data-sev="High 7.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050150.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるNULL ポインタデリファレンスに関する脆弱性</a><div class="cve-row">CVE-2026-116697, CVE-2026-116697</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.5</span></td>
+        <td class="desc">Reliable Multicast Transport Driver (RMCAST) におけるヌルポインタ参照の脆弱性により、不正な攻撃者がネットワーク上でサービス拒否攻撃を引き起こす可能性があります。</td>
+      </tr>
+      <tr data-sev="High 7" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050149.html" target="_blank" rel="noopener">マイクロソフトのAzure File Syncにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性</a><div class="cve-row">CVE-2026-118288, CVE-2026-118288</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7</span></td>
+        <td class="desc">Azure File Syncにおける重要なリソースの誤った権限割り当てにより、認可された攻撃者がローカルで権限を昇格させることが可能になる問題です。</td>
+      </tr>
+      <tr data-sev="High 8.6" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050148.html" target="_blank" rel="noopener">マイクロソフトのAzure Front Doorにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性</a><div class="cve-row">CVE-2026-118742, CVE-2026-118742</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.6</span></td>
+        <td class="desc">Azure Front Door (AFD) の重要リソースに対する誤った権限割り当てによって、不正な攻撃者がネットワーク上で権限を昇格させることが可能となります。</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049956.html" target="_blank" rel="noopener">Splunkにおける情報漏えいに関する脆弱性</a><div class="cve-row">CVE-2026-76532, CVE-2026-76532</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">Splunk Enterpriseのバージョン10.6.1未満、10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、「admin」または「power」のSplunkロールを持たないユーザーが、そのユーザーと共有された保存検索に設定されたメール通知用の認証情報を閲覧できる可能性があります。この脆弱性は、メール通知が認証情報を使用している場合に発生し、保存検索のRE</td>
+      </tr>
+      <tr data-sev="Medium 4.2" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049955.html" target="_blank" rel="noopener">Splunkにおけるセッション期限に関する脆弱性</a><div class="cve-row">CVE-2026-76533, CVE-2026-76533</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.2</span></td>
+        <td class="desc">UbuntuおよびAlmaLinux上のSplunk Enterprise バージョン10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、影響を受けるユーザーがログアウトする前に有効なSplunk Webセッションクッキーを取得した認証されていないユーザーが、ログアウト後もそのクッキーを使用してデータにアクセスし、ユーザーに許可された操作を続行できる可能性があり</td>
+      </tr>
+      <tr data-sev="Medium 4.7" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049954.html" target="_blank" rel="noopener">Splunkにおける入力確認に関する脆弱性</a><div class="cve-row">CVE-2026-76534, CVE-2026-76534</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.7</span></td>
+        <td class="desc">Windows版Splunk Enterpriseのバージョン10.4.4、10.2.8、10.0.11、9.4.16未満において、edit_user権限を持つロールのユーザーは、同一のユーザーディレクトリを共有する複数のユーザーアカウントを作成することが可能です。これにより、アカウント間でユーザー固有の設定が漏洩したり、一つのアカウントが別のアカウントで使用される設定を変更したり、個別のユーザー</td>
+      </tr>
+      <tr data-sev="Critical 9.1" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049953.html" target="_blank" rel="noopener">Splunkにおける認証に関する脆弱性</a><div class="cve-row">CVE-2026-76535, CVE-2026-76535</div></td>
+        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.1</span></td>
+        <td class="desc">Splunk Enterprise のバージョン 10.6.1、10.4.5、10.2.9、10.0.12、および 9.4.17 未満において、認証されていないユーザーが RapidDiag タスクコレクションを通じて認証済みユーザーとして任意の Search Processing Language (SPL) 検索を実行できる可能性があります。このアクセスにより、該当の認証ユーザーが利用可能なデ</td>
+      </tr>
+      <tr data-sev="Critical 9.4" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049952.html" target="_blank" rel="noopener">Splunkにおける認証に関する脆弱性</a><div class="cve-row">CVE-2026-76536, CVE-2026-76536</div></td>
+        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.4</span></td>
+        <td class="desc">Splunk Enterpriseのバージョン10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、認証されていないユーザーが空のクラスタリング共有シークレットを使用して、スタンドアロンインスタンス上のクラスタ設定Representational State Transfer（REST）APIエンドポイントを通じてクラスタリング設定を読み取りおよび変更できる可能性</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049951.html" target="_blank" rel="noopener">Splunkにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-76537, CVE-2026-76537</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">Splunk Enterpriseのバージョン10.6.0未満、10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、list_indexer_cluster機能またはedit_indexer_cluster機能のいずれも持たないユーザーが、Representational State Transfer（REST）APIを通じてクラスターマネージャーの構成バンドル</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049950.html" target="_blank" rel="noopener">Splunkにおけるデータクエリロジックの特殊要素の不適切な中立化に関する脆弱性</a><div class="cve-row">CVE-2026-76538, CVE-2026-76538</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">Splunk Enterpriseのバージョン10.4.5未満、10.2.9未満、10.0.12未満、および9.4.16未満において、「admin」または「power」のSplunkロールを持たないユーザーが、データモデルアクセラレーションを通じて特権昇格された任意のSearch Processing Language（SPL）検索を実行できます。この脆弱性は、Splunk Enterpriseが</td>
+      </tr>
+      <tr data-sev="Medium 6.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049949.html" target="_blank" rel="noopener">Splunkにおける不正な認証に関する脆弱性</a><div class="cve-row">CVE-2026-76539, CVE-2026-76539</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.5</span></td>
+        <td class="desc">Splunk Enterpriseのバージョン10.4.4未満、10.2.9未満、10.0.12未満、および9.4.16未満において、「admin」または「power」のSplunkロールを持たないユーザーが、検索ジョブのREST APIを使用して、当該ロールのsrchFilter設定で隠されるべきインデックス化イベントにアクセスできてしまう可能性があります。同じユーザーは、内部のSearch P</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049948.html" target="_blank" rel="noopener">Splunkにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-76540, CVE-2026-76540</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">Splunk Enterpriseのバージョン9.4.17未満、10.0.12未満、10.2.9未満、および10.4.5未満には、「admin」または「power」のSplunkロールを持たないユーザーが、Representational State Transfer（REST）APIを通じて権限が昇格された検索を実行するメトリックアラートを設定できる脆弱性があります。この脆弱性により、ユーザーは</td>
+      </tr>
+      <tr data-sev="Medium 4.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049947.html" target="_blank" rel="noopener">Splunkにおけるコマンドインジェクションの脆弱性</a><div class="cve-row">CVE-2026-76541, CVE-2026-76541</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.5</span></td>
+        <td class="desc">Splunk Enterpriseのバージョン10.6.0未満、10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、「power」Splunkロールを持つユーザーは、攻撃者が制御する検索処理言語（SPL）を共有データモデルの計算に格納することが可能でした。共有データモデルに対して検索を実行できるユーザーがその検索を実行すると、注入されたSPLが検索を実行したユー</td>
+      </tr>
+      <tr data-sev="Medium 5.9" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049946.html" target="_blank" rel="noopener">Splunkにおけるデータクエリロジックの特殊要素の不適切な中立化に関する脆弱性</a><div class="cve-row">CVE-2026-76542, CVE-2026-76542</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.9</span></td>
+        <td class="desc">Splunk Enterpriseのバージョン10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、認証されていないユーザーが、アクティブなSplunk Webセッションを持つユーザーを騙して、検索ページで「時間フィールドによるトップ値のレポート」を選択させる可能性があります。この選択により、任意のSearch Processing Language（SPL）検索</td>
+      </tr>
+      <tr data-sev="Medium 5.2" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049945.html" target="_blank" rel="noopener">Splunkにおけるデータクエリロジックの特殊要素の不適切な中立化に関する脆弱性</a><div class="cve-row">CVE-2026-76543, CVE-2026-76543</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.2</span></td>
+        <td class="desc">Splunk Enterprise のバージョン 10.6.1、10.4.5、10.2.9、10.0.12、および 9.4.17 未満には、「power」Splunk ロールを持つユーザーが、攻撃者が制御する Search Processing Language (SPL) を共有データモデルに保存できる可能性が存在します。この脆弱性は、データモデルエディターがプレビュー検索を作成する際にデータモ</td>
+      </tr>
+      <tr data-sev="High 8.1" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049944.html" target="_blank" rel="noopener">Splunkにおけるコマンドインジェクションの脆弱性</a><div class="cve-row">CVE-2026-76544, CVE-2026-76544</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.1</span></td>
+        <td class="desc">Splunk Enterprise のバージョン 10.4.5 未満、10.2.9 未満、10.0.12 未満、および 9.4.16 未満において、「admin」または「power」の Splunk ロールを持たないユーザーが、スケジュールされたメトリックアラート検索を任意の Search Processing Language（SPL）コマンドで実行し、平文で保存された認証情報にアクセスできる可</td>
+      </tr>
+      <tr data-sev="Medium 6.5" data-src="JVN iPedia">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049943.html" target="_blank" rel="noopener">Splunkにおけるリクエストに対するレスポンス内容の違いに起因する情報漏えいに関する脆弱性</a><div class="cve-row">CVE-2026-76545, CVE-2026-76545</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.5</span></td>
+        <td class="desc">Splunk Enterpriseのバージョン10.6.1、10.4.5、10.2.9、10.0.12、および9.4.17未満において、認証されていないユーザーがREST APIまたはSplunk Webを通じてユーザー名の存在を判別し、繰り返しログインを試みることで既存のユーザーアカウントをロックアウトさせる可能性があります。この脆弱性は、Splunk Enterpriseがロックされた既存のユ</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
         <td class="date">2026-12-25</td>
         <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049894.html" target="_blank" rel="noopener">アップルのmacOSにおける境界外読み取りに関する脆弱性</a><div class="cve-row">CVE-2026-113890, CVE-2026-113890</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.7</span></td>
-        <td class="desc">境界外読み取りの問題は、境界チェックを強化することで対処されました。この問題は macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4 で修正されています。無効なメッセージを送信するUSBデバイスを挿入すると、カーネルパニックが発生する可能性があります。</td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049808.html" target="_blank" rel="noopener">Moodleにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-133059, CVE-2026-133059</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">Moodleに脆弱性が発見されました。成績フィードバックのウェブサービスが、グループおよびコースの登録権限を適切に検証していません。編集権限のない教師として認証されたユーザーは、この脆弱性を悪用して、自分が閲覧を許可されていないグループやコースの成績フィードバックおよびユーザープロフィールの詳細にアクセスできます。これにより、不正な情報が漏洩する恐れがあります。</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049807.html" target="_blank" rel="noopener">Moodleにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-133061, CVE-2026-133061</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">Moodleに脆弱性が発見されました。成績項目のウェブサービスにおいて権限チェックが欠如しているため、学生ロールを持つ認証ユーザーが、隠されるべき成績項目名を含むコース内のすべての成績項目名を閲覧できてしまいます。この脆弱性によって、隠されたコース評価の詳細情報が不正に漏洩する可能性があります。</td>
+      </tr>
+      <tr data-sev="High 8.8" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049806.html" target="_blank" rel="noopener">MoodleにおけるSQL インジェクションの脆弱性</a><div class="cve-row">CVE-2026-133062, CVE-2026-133062</div></td>
+        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
+        <td class="desc">Moodleの外部データベース登録プラグインに脆弱性が発見されました。外部データベースに対するクエリに渡されるデータのサニタイズが不十分であるため、コース編集権限を持つ認証ユーザーが構造化クエリ言語（SQL）インジェクション攻撃を実行できる可能性があります。このプラグインがデフォルトで無効になっている場合でも、有効にされていると攻撃者は接続された外部データベース内の機密レコードを閲覧、変更、または</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049805.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133063, CVE-2026-133063</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">Moodleに脆弱性が見つかりました。アクティビティ設定を保存する際の検証が不足しているため、教師権限を持つ認証済みユーザーがアクセス権限のないコースのアクティビティを変更できてしまいます。この脆弱性により、コース教材を無許可で変更することが可能となり、コース内容の完全性が損なわれます。</td>
+      </tr>
+      <tr data-sev="Medium 4.6" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049804.html" target="_blank" rel="noopener">Moodleにおけるクロスサイトスクリプティングの脆弱性</a><div class="cve-row">CVE-2026-133064, CVE-2026-133064</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.6</span></td>
+        <td class="desc">Moodleに脆弱性が発見されました。SCORM（Sharable Content Object Reference Model）目標レポートにおける目的識別子の不十分なサニタイズにより、コンテンツアップロード権限を持つ認証ユーザーが悪意のあるスクリプトを注入可能です。別のユーザーがレポートを閲覧すると、注入されたスクリプトがそのブラウザセッション内で実行され、攻撃者が機密情報にアクセスしたり、そ</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049803.html" target="_blank" rel="noopener">Moodleにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-133065, CVE-2026-133065</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">Moodleに脆弱性が発見されました。クイズの問題バンクコールバックにおける権限チェック不足および入力検証不足により、認証されたユーザーが権限を持たない問題バンクの問題にアクセスして閲覧できる状態です。さらに、この問題によりユーザーは任意のクラスをインスタンス化し（意図しないアプリケーションオブジェクトを生成し）、さらなる不正な操作を引き起こす可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 5.4" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049802.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133066, CVE-2026-133066</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.4</span></td>
+        <td class="desc">Moodleに脆弱性が発見されました。フィードバック活動テンプレートにおける所有権の検証が不足しているため、認証された教師が自分の担当していないコースに関連付けられたテンプレートを閲覧、使用、または削除できてしまいます。これにより、コース資料への不正アクセスや改ざん、削除が発生する可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 5.4" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049801.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133067, CVE-2026-133067</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.4</span></td>
+        <td class="desc">Moodleに脆弱性が発見されました。バッジの整合性に関する所有権チェックが欠如しているため、バッジ管理権限を持つ認証済みユーザーが、自身が所有していないバッジに関連付けられた整合性情報を閲覧および変更できてしまいます。この脆弱性により、許可されていないデータの漏洩やバッジ設定の改ざんが起こる可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049800.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133068, CVE-2026-133068</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">Moodleに脆弱性が確認されました。個別の用語集エントリを表示する際の認可チェックが不適切であるため、認証済みユーザーが許可されていないコースの承認済み用語集項目を閲覧できてしまいます。この脆弱性は、制限された教育資料の情報が不正に漏えいする原因となります。</td>
+      </tr>
+      <tr data-sev="Medium 5.4" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049799.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133069, CVE-2026-133069</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.4</span></td>
+        <td class="desc">Moodleに脆弱性が発見されました。フォーラムディスカッションのウェブサービスにおいて認可チェックが欠如しており、認証済みユーザーがアクセス権を持たないコースのディスカッション情報を閲覧できてしまいます。さらに、教師権限を持つユーザーは、適切な認可を持たないコース内のフォーラムディスカッションをロックすることが可能です。本問題により、不正な情報が開示されるおよび不正なディスカッション状態が変更さ</td>
+      </tr>
+      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049798.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133070, CVE-2026-133070</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
+        <td class="desc">Moodleに脆弱性が発見されました。ウィキページのバージョンを閲覧および復元する際に認可チェックが欠如しているため、認証されたユーザーが許可されていないコースのコンテンツにアクセスできてしまいます。この問題により、攻撃者は制限されたコース教材を確認し、自分のウィキページにコピーすることが可能となり、結果として不正な情報漏洩が引き起こされます。</td>
+      </tr>
+      <tr data-sev="Medium 5.4" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049797.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133071, CVE-2026-133071</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.4</span></td>
+        <td class="desc">Moodleに脆弱性が発見されました。レッスンアクティビティページの編集時に認可チェックが欠如しているため、教師権限を持つ認証ユーザーがアクセス権限のないコースのレッスンページを閲覧し、さらに自分のレッスンに移動することが可能です。この問題により、制限されたコースコンテンツに不正アクセスし、改ざんが行われる可能性があります。</td>
+      </tr>
+      <tr data-sev="Medium 5.4" data-src="JVN iPedia">
+        <td class="date">2026-12-25</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049796.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133072, CVE-2026-133072</div></td>
+        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.4</span></td>
+        <td class="desc">Moodleに脆弱性が発見されました。クイズ編集機能における認可チェックが不十分なため、教師権限を持つ認証済みユーザーが管理権限のないクイズのスロット詳細を閲覧したり、セクションを変更したりすることが可能です。この脆弱性を悪用すると、攻撃者は適切な認可を得ずにクイズの設定を変更したり、クイズ構造の情報を開示したりする恐れがあります。</td>
       </tr>
       <tr data-sev="" data-src="JVN">
         <td class="date">2026-12-28</td>
@@ -967,6 +1177,12 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
     </tr></thead>
     <tbody>
       <tr data-src="SecurityNext">
+        <td class="date">2026-12-30</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194827" target="_blank" rel="noopener">脆弱性悪用リストに4件追加、対応期限は元日 - 米当局</a></td>
+        <td class="desc">米当局は現地時間2026年12月29日、「悪用が確認された脆弱性カタログ（KEV）」に4件の脆弱性を追加した。米行政機関の対応期限は2027年1月1日と指定されている。</td>
+      </tr>
+      <tr data-src="SecurityNext">
         <td class="date">2026-12-29</td>
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/194822" target="_blank" rel="noopener">米当局、悪用確認の脆弱性3件に注意喚起 - 対応期限は大晦日</a></td>
@@ -1079,19 +1295,13 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/194269" target="_blank" rel="noopener">顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス</a></td>
         <td class="desc">名鉄観光サービスは、顧客向けに提供しているウェブシステムが侵害され、個人情報が流出した可能性があることを明らかにした。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-24</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194644" target="_blank" rel="noopener">「CatDV Server」などの脆弱性悪用に注意喚起 - 米当局</a></td>
-        <td class="desc">米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、現地時間2026年12月23日、悪用が確認されている4件の脆弱性について注意喚起を行った。</td>
       </tr></tbody>
   </table>
   </div>
 </section>
 
 <footer>
-  <span>最終更新: 2026年12月30日 15:36 JST</span>
+  <span>最終更新: 2026年12月31日 15:31 JST</span>
   <span>情報源: JVN iPedia / JPCERT/CC / IPA / SecurityNext</span>
 </footer>
 
