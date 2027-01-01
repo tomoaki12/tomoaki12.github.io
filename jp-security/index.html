@@ -77,15 +77,15 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
     <p>JVN / JPCERT/CC / IPA / SecurityNext ― 日本関連セキュリティ情報</p>
   </div>
   <div class="stats">
-    <div class="stat danger"><div class="n">39</div><div class="l">高深刻度</div></div>
-    <div class="stat warn"><div class="n">151</div><div class="l">脆弱性</div></div>
+    <div class="stat danger"><div class="n">30</div><div class="l">高深刻度</div></div>
+    <div class="stat warn"><div class="n">122</div><div class="l">脆弱性</div></div>
     <div class="stat info"><div class="n">20</div><div class="l">ニュース</div></div>
   </div>
 </header>
 
 <!-- タブ -->
 <div class="tabs">
-  <button class="tab active" onclick="switchTab('vuln',this)">⚠️ 脆弱性情報 <span class="cnt">151</span></button>
+  <button class="tab active" onclick="switchTab('vuln',this)">⚠️ 脆弱性情報 <span class="cnt">122</span></button>
   <button class="tab" onclick="switchTab('news',this)">📰 ニュース <span class="cnt">20</span></button>
 </div>
 
@@ -104,6 +104,13 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
       <th>日付</th><th>ソース</th><th>タイトル / CVE</th><th>深刻度</th><th>概要</th>
     </tr></thead>
     <tbody>
+      <tr data-sev="" data-src="JVN iPedia">
+        <td class="date">2027-01-01</td>
+        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
+        <td class="title-cell"><a href="https://jvndb.jvn.jp/apis/myjvn" target="_blank" rel="noopener">MyJVN　該当する脆弱性対策情報はありません。</a><div class="cve-row"></div></td>
+        <td><span class="na">—</span></td>
+        <td class="desc">MyJVN　該当する脆弱性対策情報はありません。</td>
+      </tr>
       <tr data-sev="Critical 10" data-src="JVN iPedia">
         <td class="date">2026-12-31</td>
         <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
@@ -453,216 +460,6 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050097.html" target="_blank" rel="noopener">アップルのmacOSにおけるリンク解釈に関する脆弱性</a><div class="cve-row">CVE-2026-132331, CVE-2026-132331</div></td>
         <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.8</span></td>
         <td class="desc">この問題はシンボリックリンクの処理を改善することで対処されました。この問題は macOS Golden Gate 27.3、macOS Tahoe 26.7.4 で修正されています。アプリが root 権限を取得する可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7.5" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050150.html" target="_blank" rel="noopener">マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるNULL ポインタデリファレンスに関する脆弱性</a><div class="cve-row">CVE-2026-116697, CVE-2026-116697</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7.5</span></td>
-        <td class="desc">Reliable Multicast Transport Driver (RMCAST) におけるヌルポインタ参照の脆弱性により、不正な攻撃者がネットワーク上でサービス拒否攻撃を引き起こす可能性があります。</td>
-      </tr>
-      <tr data-sev="High 7" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050149.html" target="_blank" rel="noopener">マイクロソフトのAzure File Syncにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性</a><div class="cve-row">CVE-2026-118288, CVE-2026-118288</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 7</span></td>
-        <td class="desc">Azure File Syncにおける重要なリソースの誤った権限割り当てにより、認可された攻撃者がローカルで権限を昇格させることが可能になる問題です。</td>
-      </tr>
-      <tr data-sev="High 8.6" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050148.html" target="_blank" rel="noopener">マイクロソフトのAzure Front Doorにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性</a><div class="cve-row">CVE-2026-118742, CVE-2026-118742</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.6</span></td>
-        <td class="desc">Azure Front Door (AFD) の重要リソースに対する誤った権限割り当てによって、不正な攻撃者がネットワーク上で権限を昇格させることが可能となります。</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049956.html" target="_blank" rel="noopener">Splunkにおける情報漏えいに関する脆弱性</a><div class="cve-row">CVE-2026-76532, CVE-2026-76532</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">Splunk Enterpriseのバージョン10.6.1未満、10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、「admin」または「power」のSplunkロールを持たないユーザーが、そのユーザーと共有された保存検索に設定されたメール通知用の認証情報を閲覧できる可能性があります。この脆弱性は、メール通知が認証情報を使用している場合に発生し、保存検索のRE</td>
-      </tr>
-      <tr data-sev="Medium 4.2" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049955.html" target="_blank" rel="noopener">Splunkにおけるセッション期限に関する脆弱性</a><div class="cve-row">CVE-2026-76533, CVE-2026-76533</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.2</span></td>
-        <td class="desc">UbuntuおよびAlmaLinux上のSplunk Enterprise バージョン10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、影響を受けるユーザーがログアウトする前に有効なSplunk Webセッションクッキーを取得した認証されていないユーザーが、ログアウト後もそのクッキーを使用してデータにアクセスし、ユーザーに許可された操作を続行できる可能性があり</td>
-      </tr>
-      <tr data-sev="Medium 4.7" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049954.html" target="_blank" rel="noopener">Splunkにおける入力確認に関する脆弱性</a><div class="cve-row">CVE-2026-76534, CVE-2026-76534</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.7</span></td>
-        <td class="desc">Windows版Splunk Enterpriseのバージョン10.4.4、10.2.8、10.0.11、9.4.16未満において、edit_user権限を持つロールのユーザーは、同一のユーザーディレクトリを共有する複数のユーザーアカウントを作成することが可能です。これにより、アカウント間でユーザー固有の設定が漏洩したり、一つのアカウントが別のアカウントで使用される設定を変更したり、個別のユーザー</td>
-      </tr>
-      <tr data-sev="Critical 9.1" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049953.html" target="_blank" rel="noopener">Splunkにおける認証に関する脆弱性</a><div class="cve-row">CVE-2026-76535, CVE-2026-76535</div></td>
-        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.1</span></td>
-        <td class="desc">Splunk Enterprise のバージョン 10.6.1、10.4.5、10.2.9、10.0.12、および 9.4.17 未満において、認証されていないユーザーが RapidDiag タスクコレクションを通じて認証済みユーザーとして任意の Search Processing Language (SPL) 検索を実行できる可能性があります。このアクセスにより、該当の認証ユーザーが利用可能なデ</td>
-      </tr>
-      <tr data-sev="Critical 9.4" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049952.html" target="_blank" rel="noopener">Splunkにおける認証に関する脆弱性</a><div class="cve-row">CVE-2026-76536, CVE-2026-76536</div></td>
-        <td><span class="sev-badge" style="border-color:#f85149;color:#f85149">Critical 9.4</span></td>
-        <td class="desc">Splunk Enterpriseのバージョン10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、認証されていないユーザーが空のクラスタリング共有シークレットを使用して、スタンドアロンインスタンス上のクラスタ設定Representational State Transfer（REST）APIエンドポイントを通じてクラスタリング設定を読み取りおよび変更できる可能性</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049951.html" target="_blank" rel="noopener">Splunkにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-76537, CVE-2026-76537</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">Splunk Enterpriseのバージョン10.6.0未満、10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、list_indexer_cluster機能またはedit_indexer_cluster機能のいずれも持たないユーザーが、Representational State Transfer（REST）APIを通じてクラスターマネージャーの構成バンドル</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049950.html" target="_blank" rel="noopener">Splunkにおけるデータクエリロジックの特殊要素の不適切な中立化に関する脆弱性</a><div class="cve-row">CVE-2026-76538, CVE-2026-76538</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">Splunk Enterpriseのバージョン10.4.5未満、10.2.9未満、10.0.12未満、および9.4.16未満において、「admin」または「power」のSplunkロールを持たないユーザーが、データモデルアクセラレーションを通じて特権昇格された任意のSearch Processing Language（SPL）検索を実行できます。この脆弱性は、Splunk Enterpriseが</td>
-      </tr>
-      <tr data-sev="Medium 6.5" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049949.html" target="_blank" rel="noopener">Splunkにおける不正な認証に関する脆弱性</a><div class="cve-row">CVE-2026-76539, CVE-2026-76539</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.5</span></td>
-        <td class="desc">Splunk Enterpriseのバージョン10.4.4未満、10.2.9未満、10.0.12未満、および9.4.16未満において、「admin」または「power」のSplunkロールを持たないユーザーが、検索ジョブのREST APIを使用して、当該ロールのsrchFilter設定で隠されるべきインデックス化イベントにアクセスできてしまう可能性があります。同じユーザーは、内部のSearch P</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049948.html" target="_blank" rel="noopener">Splunkにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-76540, CVE-2026-76540</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">Splunk Enterpriseのバージョン9.4.17未満、10.0.12未満、10.2.9未満、および10.4.5未満には、「admin」または「power」のSplunkロールを持たないユーザーが、Representational State Transfer（REST）APIを通じて権限が昇格された検索を実行するメトリックアラートを設定できる脆弱性があります。この脆弱性により、ユーザーは</td>
-      </tr>
-      <tr data-sev="Medium 4.5" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049947.html" target="_blank" rel="noopener">Splunkにおけるコマンドインジェクションの脆弱性</a><div class="cve-row">CVE-2026-76541, CVE-2026-76541</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.5</span></td>
-        <td class="desc">Splunk Enterpriseのバージョン10.6.0未満、10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、「power」Splunkロールを持つユーザーは、攻撃者が制御する検索処理言語（SPL）を共有データモデルの計算に格納することが可能でした。共有データモデルに対して検索を実行できるユーザーがその検索を実行すると、注入されたSPLが検索を実行したユー</td>
-      </tr>
-      <tr data-sev="Medium 5.9" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049946.html" target="_blank" rel="noopener">Splunkにおけるデータクエリロジックの特殊要素の不適切な中立化に関する脆弱性</a><div class="cve-row">CVE-2026-76542, CVE-2026-76542</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.9</span></td>
-        <td class="desc">Splunk Enterpriseのバージョン10.4.5未満、10.2.9未満、10.0.12未満、および9.4.17未満において、認証されていないユーザーが、アクティブなSplunk Webセッションを持つユーザーを騙して、検索ページで「時間フィールドによるトップ値のレポート」を選択させる可能性があります。この選択により、任意のSearch Processing Language（SPL）検索</td>
-      </tr>
-      <tr data-sev="Medium 5.2" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049945.html" target="_blank" rel="noopener">Splunkにおけるデータクエリロジックの特殊要素の不適切な中立化に関する脆弱性</a><div class="cve-row">CVE-2026-76543, CVE-2026-76543</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.2</span></td>
-        <td class="desc">Splunk Enterprise のバージョン 10.6.1、10.4.5、10.2.9、10.0.12、および 9.4.17 未満には、「power」Splunk ロールを持つユーザーが、攻撃者が制御する Search Processing Language (SPL) を共有データモデルに保存できる可能性が存在します。この脆弱性は、データモデルエディターがプレビュー検索を作成する際にデータモ</td>
-      </tr>
-      <tr data-sev="High 8.1" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049944.html" target="_blank" rel="noopener">Splunkにおけるコマンドインジェクションの脆弱性</a><div class="cve-row">CVE-2026-76544, CVE-2026-76544</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.1</span></td>
-        <td class="desc">Splunk Enterprise のバージョン 10.4.5 未満、10.2.9 未満、10.0.12 未満、および 9.4.16 未満において、「admin」または「power」の Splunk ロールを持たないユーザーが、スケジュールされたメトリックアラート検索を任意の Search Processing Language（SPL）コマンドで実行し、平文で保存された認証情報にアクセスできる可</td>
-      </tr>
-      <tr data-sev="Medium 6.5" data-src="JVN iPedia">
-        <td class="date">2026-12-31</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049943.html" target="_blank" rel="noopener">Splunkにおけるリクエストに対するレスポンス内容の違いに起因する情報漏えいに関する脆弱性</a><div class="cve-row">CVE-2026-76545, CVE-2026-76545</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 6.5</span></td>
-        <td class="desc">Splunk Enterpriseのバージョン10.6.1、10.4.5、10.2.9、10.0.12、および9.4.17未満において、認証されていないユーザーがREST APIまたはSplunk Webを通じてユーザー名の存在を判別し、繰り返しログインを試みることで既存のユーザーアカウントをロックアウトさせる可能性があります。この脆弱性は、Splunk Enterpriseがロックされた既存のユ</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049808.html" target="_blank" rel="noopener">Moodleにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-133059, CVE-2026-133059</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">Moodleに脆弱性が発見されました。成績フィードバックのウェブサービスが、グループおよびコースの登録権限を適切に検証していません。編集権限のない教師として認証されたユーザーは、この脆弱性を悪用して、自分が閲覧を許可されていないグループやコースの成績フィードバックおよびユーザープロフィールの詳細にアクセスできます。これにより、不正な情報が漏洩する恐れがあります。</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049807.html" target="_blank" rel="noopener">Moodleにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-133061, CVE-2026-133061</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">Moodleに脆弱性が発見されました。成績項目のウェブサービスにおいて権限チェックが欠如しているため、学生ロールを持つ認証ユーザーが、隠されるべき成績項目名を含むコース内のすべての成績項目名を閲覧できてしまいます。この脆弱性によって、隠されたコース評価の詳細情報が不正に漏洩する可能性があります。</td>
-      </tr>
-      <tr data-sev="High 8.8" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049806.html" target="_blank" rel="noopener">MoodleにおけるSQL インジェクションの脆弱性</a><div class="cve-row">CVE-2026-133062, CVE-2026-133062</div></td>
-        <td><span class="sev-badge" style="border-color:#f0883e;color:#f0883e">High 8.8</span></td>
-        <td class="desc">Moodleの外部データベース登録プラグインに脆弱性が発見されました。外部データベースに対するクエリに渡されるデータのサニタイズが不十分であるため、コース編集権限を持つ認証ユーザーが構造化クエリ言語（SQL）インジェクション攻撃を実行できる可能性があります。このプラグインがデフォルトで無効になっている場合でも、有効にされていると攻撃者は接続された外部データベース内の機密レコードを閲覧、変更、または</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049805.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133063, CVE-2026-133063</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">Moodleに脆弱性が見つかりました。アクティビティ設定を保存する際の検証が不足しているため、教師権限を持つ認証済みユーザーがアクセス権限のないコースのアクティビティを変更できてしまいます。この脆弱性により、コース教材を無許可で変更することが可能となり、コース内容の完全性が損なわれます。</td>
-      </tr>
-      <tr data-sev="Medium 4.6" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049804.html" target="_blank" rel="noopener">Moodleにおけるクロスサイトスクリプティングの脆弱性</a><div class="cve-row">CVE-2026-133064, CVE-2026-133064</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.6</span></td>
-        <td class="desc">Moodleに脆弱性が発見されました。SCORM（Sharable Content Object Reference Model）目標レポートにおける目的識別子の不十分なサニタイズにより、コンテンツアップロード権限を持つ認証ユーザーが悪意のあるスクリプトを注入可能です。別のユーザーがレポートを閲覧すると、注入されたスクリプトがそのブラウザセッション内で実行され、攻撃者が機密情報にアクセスしたり、そ</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049803.html" target="_blank" rel="noopener">Moodleにおける認証の欠如に関する脆弱性</a><div class="cve-row">CVE-2026-133065, CVE-2026-133065</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">Moodleに脆弱性が発見されました。クイズの問題バンクコールバックにおける権限チェック不足および入力検証不足により、認証されたユーザーが権限を持たない問題バンクの問題にアクセスして閲覧できる状態です。さらに、この問題によりユーザーは任意のクラスをインスタンス化し（意図しないアプリケーションオブジェクトを生成し）、さらなる不正な操作を引き起こす可能性があります。</td>
-      </tr>
-      <tr data-sev="Medium 5.4" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049802.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133066, CVE-2026-133066</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.4</span></td>
-        <td class="desc">Moodleに脆弱性が発見されました。フィードバック活動テンプレートにおける所有権の検証が不足しているため、認証された教師が自分の担当していないコースに関連付けられたテンプレートを閲覧、使用、または削除できてしまいます。これにより、コース資料への不正アクセスや改ざん、削除が発生する可能性があります。</td>
-      </tr>
-      <tr data-sev="Medium 5.4" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049801.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133067, CVE-2026-133067</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.4</span></td>
-        <td class="desc">Moodleに脆弱性が発見されました。バッジの整合性に関する所有権チェックが欠如しているため、バッジ管理権限を持つ認証済みユーザーが、自身が所有していないバッジに関連付けられた整合性情報を閲覧および変更できてしまいます。この脆弱性により、許可されていないデータの漏洩やバッジ設定の改ざんが起こる可能性があります。</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049800.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133068, CVE-2026-133068</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">Moodleに脆弱性が確認されました。個別の用語集エントリを表示する際の認可チェックが不適切であるため、認証済みユーザーが許可されていないコースの承認済み用語集項目を閲覧できてしまいます。この脆弱性は、制限された教育資料の情報が不正に漏えいする原因となります。</td>
-      </tr>
-      <tr data-sev="Medium 5.4" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049799.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133069, CVE-2026-133069</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.4</span></td>
-        <td class="desc">Moodleに脆弱性が発見されました。フォーラムディスカッションのウェブサービスにおいて認可チェックが欠如しており、認証済みユーザーがアクセス権を持たないコースのディスカッション情報を閲覧できてしまいます。さらに、教師権限を持つユーザーは、適切な認可を持たないコース内のフォーラムディスカッションをロックすることが可能です。本問題により、不正な情報が開示されるおよび不正なディスカッション状態が変更さ</td>
-      </tr>
-      <tr data-sev="Medium 4.3" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049798.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133070, CVE-2026-133070</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 4.3</span></td>
-        <td class="desc">Moodleに脆弱性が発見されました。ウィキページのバージョンを閲覧および復元する際に認可チェックが欠如しているため、認証されたユーザーが許可されていないコースのコンテンツにアクセスできてしまいます。この問題により、攻撃者は制限されたコース教材を確認し、自分のウィキページにコピーすることが可能となり、結果として不正な情報漏洩が引き起こされます。</td>
-      </tr>
-      <tr data-sev="Medium 5.4" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049797.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133071, CVE-2026-133071</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.4</span></td>
-        <td class="desc">Moodleに脆弱性が発見されました。レッスンアクティビティページの編集時に認可チェックが欠如しているため、教師権限を持つ認証ユーザーがアクセス権限のないコースのレッスンページを閲覧し、さらに自分のレッスンに移動することが可能です。この問題により、制限されたコースコンテンツに不正アクセスし、改ざんが行われる可能性があります。</td>
-      </tr>
-      <tr data-sev="Medium 5.4" data-src="JVN iPedia">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#58a6ff;color:#58a6ff">JVN iPedia</span></td>
-        <td class="title-cell"><a href="https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049796.html" target="_blank" rel="noopener">Moodleにおけるユーザ制御の鍵による認証回避に関する脆弱性</a><div class="cve-row">CVE-2026-133072, CVE-2026-133072</div></td>
-        <td><span class="sev-badge" style="border-color:#d29922;color:#d29922">Medium 5.4</span></td>
-        <td class="desc">Moodleに脆弱性が発見されました。クイズ編集機能における認可チェックが不十分なため、教師権限を持つ認証済みユーザーが管理権限のないクイズのスロット詳細を閲覧したり、セクションを変更したりすることが可能です。この脆弱性を悪用すると、攻撃者は適切な認可を得ずにクイズの設定を変更したり、クイズ構造の情報を開示したりする恐れがあります。</td>
       </tr>
       <tr data-sev="" data-src="JVN">
         <td class="date">2026-12-28</td>
@@ -1177,6 +974,12 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
     </tr></thead>
     <tbody>
       <tr data-src="SecurityNext">
+        <td class="date">2026-12-31</td>
+        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
+        <td class="title-cell"><a href="https://www.security-next.com/194844" target="_blank" rel="noopener">「PaperCut」や「Trellix」などの脆弱性悪用で注意喚起 - 米当局</a></td>
+        <td class="desc">米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、悪用が確認されている脆弱性8件について注意喚起を行った。4製品が対象でいずれも年明け1月2日を対応期限としており、侵害調査も必要となる。</td>
+      </tr>
+      <tr data-src="SecurityNext">
         <td class="date">2026-12-30</td>
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/194827" target="_blank" rel="noopener">脆弱性悪用リストに4件追加、対応期限は元日 - 米当局</a></td>
@@ -1289,19 +1092,13 @@ footer{margin-top:20px;padding-top:14px;border-top:1px solid var(--bd);font-size
         <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
         <td class="title-cell"><a href="https://www.security-next.com/194724" target="_blank" rel="noopener">開示文書の墨塗り処理で不備、異なる手順で発生 - つくば市</a></td>
         <td class="desc">茨城県つくば市は、墨塗り処理に不備があるPDF文書を請求者へ開示したことを明らかにした。</td>
-      </tr>
-      <tr data-src="SecurityNext">
-        <td class="date">2026-12-25</td>
-        <td><span class="src-badge" style="border-color:#3fb950;color:#3fb950">SecurityNext</span></td>
-        <td class="title-cell"><a href="https://www.security-next.com/194269" target="_blank" rel="noopener">顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス</a></td>
-        <td class="desc">名鉄観光サービスは、顧客向けに提供しているウェブシステムが侵害され、個人情報が流出した可能性があることを明らかにした。</td>
       </tr></tbody>
   </table>
   </div>
 </section>
 
 <footer>
-  <span>最終更新: 2026年12月31日 15:31 JST</span>
+  <span>最終更新: 2027年01月01日 16:00 JST</span>
   <span>情報源: JVN iPedia / JPCERT/CC / IPA / SecurityNext</span>
 </footer>
 
